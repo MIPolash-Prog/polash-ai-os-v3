@@ -1,0 +1,730 @@
+  <!-- ===== BOOT SEQUENCE (first visit per session) ===== -->
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot-inner">
+      <div class="boot-logo"><span>P</span></div>
+      <div class="boot-name">Polash <span class="grad-text">AI OS</span></div>
+      <div class="boot-lines" id="bootLines"></div>
+      <div class="boot-bar"><i id="bootBar"></i></div>
+      <div class="boot-hint" data-i18n="boot_skip">Click to skip</div>
+    </div>
+  </div>
+
+  <div class="bg" aria-hidden="true">
+    <span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span>
+    <span class="grid"></span><span class="noise"></span>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ===== Top bar ===== -->
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#home" aria-label="Polash AI OS — home">
+        <span class="logo"><span>P</span></span>
+        <span class="brand-text"><strong>Polash <span class="grad-text">AI OS</span></strong><small data-i18n="brandSub">Personal AI OS</small></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#start" data-i18n="nav_start">Start</a>
+        <a href="#tools" data-i18n="nav_tools">AI Tools</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#work" data-i18n="nav_work">Work</a>
+        <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+        <a href="#apps" data-i18n="nav_apps">Apps</a>
+        <a href="#blog" data-i18n="nav_blog">Insights</a>
+        <a href="#time" data-i18n="nav_time">World Clock</a>
+        <a href="#grow" data-i18n="nav_grow">Learn &amp; Grow</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="top-actions">
+        <button class="icon-btn search-btn" id="searchBtn" type="button" aria-label="Search (Ctrl + K)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="pill-btn" id="langBtn" type="button" aria-label="Change language">বাংলা</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle theme"><span id="themeIco">☀</span></button>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero wrap" id="home">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">Open for projects · Dhaka</span><span class="eyebrow-sep">•</span><span id="heroClock" class="mono">--:--</span></span>
+        <span class="eyebrow designtag" id="designTag">Design 1 / 12</span>
+        <h1 data-i18n-html="h1">Build. Learn. Earn. <span class="grad-text">Grow.</span></h1>
+        <p class="lead" data-i18n="heroLead">A calm, fast AI workspace for everything I build — web projects, 500+ curated AI tools, freelancing, teaching and 13 YouTube channels. One place, no clutter.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact"><span data-i18n="cta_project">Start a project</span><svg viewBox="0 0 24 24" aria-hidden="true" class="btn-ico"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          <a class="btn btn-ghost" href="#tools" data-i18n="cta_tools">Explore AI tools</a>
+          <button class="btn btn-quiet" type="button" id="heroAsk" data-i18n="cta_ask">Ask the assistant</button>
+        </div>
+        <div class="hero-preview reveal" id="heroPreview"></div>
+        <div class="stats">
+          <div class="stat"><span class="stat-ico" aria-hidden="true">📈</span><strong class="count" data-count="5" data-suffix="+">0</strong><span data-i18n="stat_years">Years freelancing</span></div>
+          <div class="stat"><span class="stat-ico" aria-hidden="true">🧩</span><strong class="count" data-count="500" data-suffix="+">0</strong><span data-i18n="stat_projects">Projects delivered</span></div>
+          <div class="stat"><span class="stat-ico" aria-hidden="true">▶️</span><strong class="count" data-count="13" data-suffix="">0</strong><span data-i18n="stat_channels">YouTube channels</span></div>
+          <div class="stat"><span class="stat-ico" aria-hidden="true">🧠</span><strong class="count" data-count="500" data-suffix="">0</strong><span data-i18n="stat_tools">AI tools curated</span></div>
+        </div>
+      </div>
+
+      <!-- Smart assistant -->
+      <aside class="assistant card reveal" id="assistant" aria-labelledby="asstTitle">
+        <div class="asst-glow" aria-hidden="true"></div>
+        <header class="asst-head">
+          <div class="avatar">P</div>
+          <div class="asst-id">
+            <h2 id="asstTitle" data-i18n="asst_title">Polash Assistant</h2>
+            <small><span class="dot-online"></span><span data-i18n="asst_status">Online · smart mode</span></small>
+          </div>
+          <button class="icon-btn ghost-mini" id="chatReset" type="button" aria-label="Clear chat" title="Clear chat">⟲</button>
+        </header>
+
+        <div class="asst-body" id="chat" aria-live="polite"></div>
+
+        <div class="asst-suggest" id="suggest" role="group" aria-label="Quick topics">
+          <button type="button" class="chip" data-intent="who" data-i18n="sugg_who">Who is Polash?</button>
+          <button type="button" class="chip" data-intent="services" data-i18n="sugg_services">Services</button>
+          <button type="button" class="chip" data-intent="hire" data-i18n="sugg_hire">How to hire?</button>
+          <button type="button" class="chip" data-intent="price" data-i18n="sugg_price">Pricing</button>
+          <button type="button" class="chip" data-intent="work" data-i18n="sugg_work">Recent work</button>
+          <button type="button" class="chip" data-intent="tools" data-i18n="sugg_tools">Best AI tools</button>
+          <button type="button" class="chip" data-intent="contact" data-i18n="sugg_contact">Contact</button>
+        </div>
+
+        <form class="asst-form" id="chatForm" autocomplete="off">
+          <input id="chatInput" type="text" data-i18n-ph="asst_placeholder" placeholder="Ask anything…" aria-label="Message">
+          <button class="send-btn" type="submit" aria-label="Send">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 15-8-5 8 5 8-15-8Z"/></svg>
+          </button>
+        </form>
+      </aside>
+    </section>
+
+
+    <!-- ================= OS STATUS BAR ================= -->
+    <div class="osbar" id="osbar" aria-hidden="true">
+      <div class="wrap osbar-inner">
+        <span class="os-item"><span class="dot-online"></span><b data-i18n="os_status">System online</b></span>
+        <span class="os-item os-sep">|</span>
+        <span class="os-item">🕐 <b id="osClock" class="mono">--:--:--</b> <small>Dhaka</small></span>
+        <span class="os-item os-sep">|</span>
+        <span class="os-item os-hide"><b id="osDate" class="mono">—</b></span>
+        <span class="os-flex"></span>
+        <span class="os-item os-hide">v3 · <b>12 designs</b></span>
+        <span class="os-item os-sep os-hide">|</span>
+        <span class="os-item">⚡ <b>24 prompts</b> · <b>20 tools</b></span>
+        <span class="os-item os-sep">|</span>
+        <span class="os-item os-live"><span class="pulse"></span><b data-i18n="os_open">Open for projects</b></span>
+      </div>
+    </div>
+
+    <!-- ================= QUICK START ================= -->
+    <section class="section wrap" id="start">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="01" data-i18n="start_title">Quick start</h2>
+          <p data-i18n="start_sub">Jump straight into your daily flows</p>
+        </div>
+        <a class="head-link" href="#contact" data-i18n="start_link">Need something else? →</a>
+      </div>
+      <div class="actions">
+        <a class="action card reveal" href="#tools">
+          <span class="ico">🧠</span>
+          <div><strong data-i18n="act1_t">Ask an AI assistant</strong><small>ChatGPT · Claude · Gemini</small></div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="action card reveal" href="#tools">
+          <span class="ico">🛠️</span>
+          <div><strong data-i18n="act2_t">Build a project</strong><small>Cursor · Lovable · v0</small></div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="action card reveal" href="#contact">
+          <span class="ico">🚀</span>
+          <div><strong data-i18n="act3_t">Start a project</strong><small data-i18n="act3_d">Send a brief in 2 minutes</small></div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="action card reveal" href="#grow">
+          <span class="ico">📚</span>
+          <div><strong data-i18n="act4_t">Learn something</strong><small data-i18n="act4_d">Courses · teaching · vault</small></div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="action card reveal" href="#services">
+          <span class="ico">💼</span>
+          <div><strong data-i18n="act5_t">Show my work</strong><small data-i18n="act5_d">Services &amp; case studies</small></div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="action card reveal" href="#apps">
+          <span class="ico">🔗</span>
+          <div><strong data-i18n="act6_t">Connected apps</strong><small data-i18n="act6_d">Mail · Drive · Docs · Dropbox</small></div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= AI TOOLS ================= -->
+    <section class="section wrap" id="tools">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="02" data-i18n="tools_title">AI Tools Hub</h2>
+          <p data-i18n="tools_sub">Hand-picked tools, searchable and categorised</p>
+        </div>
+        <span class="count-pill"><strong id="toolCount">0</strong> <span data-i18n="tools_count">tools</span></span>
+      </div>
+      <div class="tools-bar reveal">
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="toolSearch" data-i18n-ph="tools_search_ph" placeholder="Search tools…" aria-label="Search tools">
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Categories"></div>
+      </div>
+      <div class="tools-grid" id="toolGrid"></div>
+      <p class="empty" id="toolEmpty" hidden data-i18n="no_results">No tools match. Try another word.</p>
+    </section>
+
+    <!-- ================= PROMPT LIBRARY ================= -->
+    <section class="section wrap" id="prompts">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="03" data-i18n="prompts_title">Prompt library</h2>
+          <p data-i18n="prompts_sub">Copy a proven prompt, paste it into any AI tool, fill the {placeholders}</p>
+        </div>
+        <span class="count-pill"><strong id="promptCount">0</strong> <span data-i18n="prompts_count">prompts</span></span>
+      </div>
+      <div class="filters reveal" id="promptFilters" role="group" aria-label="Prompt categories"></div>
+      <div class="prompt-grid" id="promptGrid"></div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section wrap" id="services">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="04" data-i18n="services_title">Services</h2>
+          <p data-i18n="services_sub">What I can build and grow for you</p>
+        </div>
+        <a class="head-link" href="#contact" data-i18n="services_link">Request a quote →</a>
+      </div>
+      <div class="services">
+        <article class="service card reveal"><span class="ico">🌐</span><h3 data-i18n="svc1_t">Web Development</h3><p data-i18n="svc1_d">Fast, responsive websites, landing pages and web apps.</p><span class="svc-line"></span></article>
+        <article class="service card reveal"><span class="ico">🤖</span><h3 data-i18n="svc2_t">AI Tools &amp; Automation</h3><p data-i18n="svc2_d">Custom AI workflows, bots and time-saving automation.</p><span class="svc-line"></span></article>
+        <article class="service card reveal"><span class="ico">🔍</span><h3 data-i18n="svc3_t">SEO</h3><p data-i18n="svc3_d">Strategy, technical audits and keyword-led content.</p><span class="svc-line"></span></article>
+        <article class="service card reveal"><span class="ico">📈</span><h3 data-i18n="svc4_t">Digital Marketing</h3><p data-i18n="svc4_d">Campaigns, funnels and clear reporting on what works.</p><span class="svc-line"></span></article>
+        <article class="service card reveal"><span class="ico">▶️</span><h3 data-i18n="svc5_t">YouTube Growth</h3><p data-i18n="svc5_d">Scripts, planning and packaging for channels that grow.</p><span class="svc-line"></span></article>
+        <article class="service card reveal"><span class="ico">🎧</span><h3 data-i18n="svc6_t">Virtual Assistance</h3><p data-i18n="svc6_d">Reliable admin, research and inbox support.</p><span class="svc-line"></span></article>
+      </div>
+    </section>
+
+    <!-- ================= WORK / CASE STUDIES ================= -->
+    <section class="section wrap" id="work">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="05" data-i18n="work_title">Selected work</h2>
+          <p data-i18n="work_sub">Real projects, real numbers — brief, what I did, what happened</p>
+        </div>
+      </div>
+      <div class="case-grid" id="caseGrid"></div>
+      <div class="reviews" id="reviewGrid"></div>
+    </section>
+
+    <!-- ================= PRICING & PROCESS ================= -->
+    <section class="section wrap" id="pricing">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="06" data-i18n="pricing_title">How we work</h2>
+          <p data-i18n="pricing_sub">Clear packages, a simple process, no surprises</p>
+        </div>
+      </div>
+      <div class="price-grid" id="priceGrid"></div>
+      <ol class="process" id="processList"></ol>
+    </section>
+
+    <!-- ================= CONNECTED APPS ================= -->
+    <section class="section wrap" id="apps">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="07" data-i18n="apps_title">Connected apps</h2>
+          <p data-i18n="apps_sub">One tap opens each app in a new tab</p>
+        </div>
+      </div>
+      <div class="apps">
+        <a class="app card reveal" href="https://mail.google.com/" target="_blank" rel="noopener"><span class="ico">📧</span><strong>Gmail</strong><small data-i18n="app_mail">Mail</small></a>
+        <a class="app card reveal" href="https://outlook.live.com/mail/" target="_blank" rel="noopener"><span class="ico">📬</span><strong>Outlook</strong><small data-i18n="app_mail">Mail</small></a>
+        <a class="app card reveal" href="https://drive.google.com/" target="_blank" rel="noopener"><span class="ico">🗂️</span><strong>Google Drive</strong><small data-i18n="app_files">Files · Sheets</small></a>
+        <a class="app card reveal" href="https://docs.google.com/" target="_blank" rel="noopener"><span class="ico">📄</span><strong>Google Docs</strong><small data-i18n="app_docs">Documents</small></a>
+        <a class="app card reveal" href="https://www.dropbox.com/home" target="_blank" rel="noopener"><span class="ico">📦</span><strong>Dropbox</strong><small data-i18n="app_share">File sharing</small></a>
+        <a class="app card reveal" href="https://onedrive.live.com/" target="_blank" rel="noopener"><span class="ico">☁️</span><strong>OneDrive</strong><small data-i18n="app_backup">Backup</small></a>
+      </div>
+    </section>
+
+    <!-- ================= WORLD CLOCK ================= -->
+    <section class="section wrap" id="time">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="08" data-i18n="time_title">World clock</h2>
+          <p data-i18n="time_sub">Dhaka and my markets, right now</p>
+        </div>
+        <span class="count-pill live"><span class="pulse"></span><span data-i18n="time_live">Live</span></span>
+      </div>
+      <div class="clocks" id="clocks"></div>
+    </section>
+
+    <!-- ================= LEARN & GROW ================= -->
+    <section class="section wrap" id="grow">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="09" data-i18n="grow_title">Learn &amp; Grow</h2>
+          <p data-i18n="grow_sub">Teaching, content and knowledge in one place</p>
+        </div>
+      </div>
+      <div class="channels-wrap">
+        <div class="sub-head">
+          <h3 data-i18n="channels_title">13 YouTube channels</h3>
+          <p data-i18n="channels_sub">One connected system across regions and niches</p>
+        </div>
+        <div class="yt-grid" id="ytGrid"></div>
+      </div>
+
+      <div class="sub-head" style="margin-top:38px">
+        <h3 data-i18n="resources_title">Free resources</h3>
+        <p data-i18n="resources_sub">Guides, learning platforms and freelance marketplaces I actually use</p>
+      </div>
+      <div class="guides" id="guideGrid"></div>
+      <div class="link-cols">
+        <div class="link-col card"><h4 data-i18n="learn_pl">Learn platforms</h4><div class="link-list" id="learnList"></div></div>
+        <div class="link-col card"><h4 data-i18n="learn_fr">Freelance platforms</h4><div class="link-list" id="freeList"></div></div>
+        <div class="link-col card"><h4 data-i18n="learn_tools">Teaching AI tools</h4><div class="link-list" id="teachList"></div></div>
+      </div>
+
+      <div class="services grow">
+        <article class="service card reveal"><span class="ico">🎓</span><h3 data-i18n="grow1_t">Teaching</h3><p data-i18n="grow1_d">Lessons, quizzes and slides for learners.</p></article>
+        <article class="service card reveal"><span class="ico">📺</span><h3 data-i18n="grow2_t">YouTube Network</h3><p data-i18n="grow2_d">13 channels run as one connected system.</p></article>
+        <article class="service card reveal"><span class="ico">🗃️</span><h3 data-i18n="grow3_t">Knowledge Vault</h3><p data-i18n="grow3_d">Notes, prompts and certificates, always handy.</p></article>
+      </div>
+    </section>
+
+    <!-- ================= INSIGHTS ================= -->
+    <section class="section wrap" id="blog">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="10" data-i18n="blog_title">Insights</h2>
+          <p data-i18n="blog_sub">Short, practical notes on SEO, ads and building online</p>
+        </div>
+        <span class="count-pill"><strong id="blogCount">0</strong> <span data-i18n="blog_count">articles</span></span>
+      </div>
+      <div class="blog-grid" id="blogGrid"></div>
+    </section>
+
+
+    <!-- ================= KNOWLEDGE VAULT ================= -->
+    <section class="section wrap" id="vault">
+      <div class section-head reveal>
+        <div>
+          <h2 data-num="11" data-i18n="vault_title">Knowledge Vault</h2>
+          <p data-i18n="vault_sub">Your second brain — notes, battle-tested prompts and certificates, saved on this device</p>
+        </div>
+        <span class="count-pill"><strong id="vaultCount">0</strong> <span data-i18n="vault_count">items</span></span>
+      </div>
+      <div class="os-stats reveal" id="vaultStats"></div>
+      <div class="tb-row reveal">
+        <div class="tb-tabs" id="vaultTabs" role="tablist">
+          <button class="tb-tab on" type="button" data-tab="notes" data-i18n="vault_tab_notes">Notes</button>
+          <button class="tb-tab" type="button" data-tab="prompts" data-i18n="vault_tab_prompts">Prompts</button>
+          <button class="tb-tab" type="button" data-tab="certs" data-i18n="vault_tab_certs">Certificates</button>
+        </div>
+        <input class="tb-search" type="search" id="vaultSearch" data-i18n-ph="vault_search_ph" placeholder="Search vault…" aria-label="Search vault">
+        <button class="btn btn-primary btn-sm" type="button" id="vaultNew">+ <span id="vaultNewLabel">New note</span></button>
+      </div>
+      <div id="vaultBody" class="reveal in"></div>
+    </section>
+
+    <!-- ================= PLAYBOOK WORKSPACE ================= -->
+    <section class="section wrap" id="workspace">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="12" data-i18n="ws_title">Playbook Workspace</h2>
+          <p data-i18n="ws_sub">Everything I build, ship and reuse — one organized system instead of scattered files</p>
+        </div>
+        <span class="count-pill"><strong id="wsCount">12</strong> <span data-i18n="ws_count">collections</span></span>
+      </div>
+      <div class="term reveal" id="agentTerm">
+        <div class="term-head">
+          <span class="term-dot rd"></span><span class="term-dot yl"></span><span class="term-dot gr"></span>
+          <b data-i18n="ws_term">AGENT TERMINAL — LIVE SYSTEM LOGS</b>
+          <span class="term-live"><i></i> LIVE</span>
+          <button class="term-btn" type="button" id="termClr">CLR</button>
+        </div>
+        <div class="term-body" id="termBody" aria-live="polite"></div>
+        <div class="term-foot"><span>polash@ai-os:~$</span><input id="termInput" aria-label="terminal command" spellcheck="false" autocomplete="off"></div>
+      </div>
+      <div class="col-grid reveal" id="colGrid"></div>
+      <div class="os-sub reveal">
+        <h3 data-i18n="ws_chains">AI Prompt Library</h3>
+        <p data-i18n="ws_chains_sub">Reusable prompt chains for my daily work</p>
+      </div>
+      <div class="chain-grid reveal" id="chainGrid"></div>
+    </section>
+
+    <!-- ================= YOUTUBE ECOSYSTEM ================= -->
+    <section class="section wrap" id="youtube">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="13" data-i18n="yt_title">YouTube Ecosystem</h2>
+          <p data-i18n="yt_sub">Mystic Globe Docs — one documentary brand published through 13 channels, one per market</p>
+        </div>
+        <span class="count-pill"><strong>13</strong> <span data-i18n="yt_count">channels</span></span>
+      </div>
+      <div class="yt-hero reveal">
+        <img id="ytLogo" alt="Mystic Globe Docs logo" width="92" height="92">
+        <div class="yt-hero-copy">
+          <b data-i18n="yt_brand">Mystic Globe Docs Network</b>
+          <p data-i18n="yt_brand_p">Channel cards, analytics, production workflow and the full research → publish toolchain — the same repeatable pipeline for every hub.</p>
+        </div>
+      </div>
+      <div class="os-stats reveal" id="ytStats"></div>
+      <div class="os-sub reveal">
+        <h3 data-i18n="yt_net">Channel Network</h3>
+        <p data-i18n="yt_net_sub">Each hub runs its own market, language and format</p>
+      </div>
+      <div class="yt-hub-grid reveal" id="ytHubGrid"></div>
+      <div class="os-sub os-sub-row reveal">
+        <div>
+          <h3 data-i18n="yt_cal">Content Calendar</h3>
+          <p data-i18n="yt_cal_sub">Upload slots across all 13 hubs — research → publish in one view</p>
+        </div>
+        <button class="btn btn-primary btn-sm" type="button" id="ytCalAdd">+ <span data-i18n="yt_cal_add">Add slot</span></button>
+      </div>
+      <div class="reveal" id="ytCalBox"></div>
+      <div class="os-sub reveal">
+        <h3 data-i18n="yt_flow">Content Workflow</h3>
+        <p data-i18n="yt_flow_sub">The same repeatable pipeline for every hub</p>
+      </div>
+      <div class="flow reveal" id="ytFlow"></div>
+      <div class="os-sub reveal">
+        <h3 data-i18n="yt_kit">Production Toolkit</h3>
+        <p data-i18n="yt_kit_sub">Research, scripts, thumbnails, video, audio and publishing</p>
+      </div>
+      <div class="toolkit-grid reveal" id="ytToolkit"></div>
+    </section>
+
+    <!-- ================= FREE AI HUB ================= -->
+    <section class="section wrap" id="aifree">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="14" data-i18n="fa_title">Free AI Hub</h2>
+          <p data-i18n="fa_sub">কোন ফ্রি AI কোন কাজে সেরা — সৎ তুলনামূলক রিপোর্ট, তারপর সব টুলের লাইভ ডিরেক্টরি</p>
+        </div>
+        <span class="count-pill"><strong id="faCount">0</strong> <span data-i18n="fa_count">free tools</span></span>
+      </div>
+      <div class="card fa-report reveal">
+        <h3 data-i18n="fa_report_h">🧭 সৎ রিপোর্ট: কোন AI কোন কাজে সেরা?</h3>
+        <p data-i18n-html="fa_report_p">সব কাজে সেরা বলে কিছু নেই — কাজ অনুযায়ী জয়ী বদলায়। <b>Arena Agent Mode</b>-এর শক্তি হলো আসল কাজ করে দেওয়া (ফাইল বানানো, কোড চালানো, APK বিল্ড, GitHub push)। নির্দিষ্ট কাজে নিচের ফ্রি টুলগুলো এগিয়ে থাকতে পারে:</p>
+        <h4 data-i18n="fa_gen_h">🤖 সাধারণ ফ্রি AI (চ্যাট / লেখা / রিসার্চ)</h4>
+        <div id="faGen"></div>
+        <h4 data-i18n="fa_agent_h">🛠️ ফ্রি AI Agent (কোডিং — যারা নিজে কাজ করে)</h4>
+        <div id="faAgent"></div>
+        <h4 data-i18n="fa_rec_h">🎯 আমার পরামর্শ (আপনার জন্য)</h4>
+        <div class="fa-rec" id="faRec"></div>
+      </div>
+      <div class="os-sub reveal">
+        <h3 data-i18n="fa_studio_h">💻 ল্যাপটপ কোডিং স্টুডিও</h3>
+        <p data-i18n="fa_studio_sub">এক ক্লিকে এডিটর, এজেন্ট ও রিপো — ফ্রি-তেই পুরো ওয়ার্কফ্লো</p>
+      </div>
+      <div class="fa-studio reveal" id="faStudio"></div>
+      <div class="os-sub os-sub-row reveal">
+        <div>
+          <h3><span data-i18n="fa_dir_h">📚 সব টুলের ডিরেক্টরি</span> <span class="live-dot">● LIVE</span></h3>
+          <p data-i18n="fa_dir_sub">ডাটা free-ai.json থেকে — ফাইল বদলালেই সাইটে নতুন তথ্য</p>
+        </div>
+      </div>
+      <div class="fa-bar reveal">
+        <div class="fa-cats" id="faCats" role="group" aria-label="Categories"></div>
+        <input class="tb-search" type="search" id="faSearch" data-i18n-ph="fa_search_ph" placeholder="🔍 টুল খুঁজুন…" aria-label="Search free AI tools">
+      </div>
+      <div class="fa-status" id="faStatus">লোড হচ্ছে…</div>
+      <div class="fa-grid reveal" id="faGrid"></div>
+      <div class="card fa-tips reveal" data-i18n-html="fa_tips">💡 <b>টিপস:</b> ফ্রি লিমিট প্রায়ই বদলায় — টুলে গিয়ে সর্বশেষ অফার দেখে নিন। এই অংশের ডাটা <b>free-ai.json</b> থেকে অটো-আপডেট হয় — শুধু ওই ফাইলটি বদলালেই সাইটে নতুন তথ্য আসবে।</div>
+    </section>
+
+    <!-- ================= AI AUTOMATION HUB ================= -->
+    <section class="section wrap" id="automation">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="15" data-i18n="auto_title">AI Automation Hub</h2>
+          <p data-i18n="auto_sub">SEO audit pipelines, autonomous code generation and video workflows — wired for n8n / Make.com webhooks</p>
+        </div>
+      </div>
+      <div class="auto-grid reveal">
+        <div class="card">
+          <h3 class="auto-h">🔍 <span data-i18n="auto_seo">SEO Audit Pipeline</span></h3>
+          <div class="field"><label class="label" for="seoaTarget" data-i18n="auto_target">Keyword or URL</label><input class="input" id="seoaTarget" placeholder="e.g. seo services dhaka"></div>
+          <div class="g2">
+            <div class="field"><label class="label" for="seoaEngine" data-i18n="auto_engine">Engine</label>
+              <select class="select" id="seoaEngine"><option>Google</option><option>Bing</option><option>YouTube</option></select></div>
+            <div class="field"><label class="label" for="seoaComp" data-i18n="auto_comp">Competitors to scrape</label><input class="input" id="seoaComp" value="5"></div>
+          </div>
+          <div class="field"><label class="label" for="seoaWebhook" data-i18n="auto_hook">n8n / Make.com webhook (optional)</label><input class="input" id="seoaWebhook" placeholder="https://…"></div>
+          <div class="btn-row">
+            <button class="btn btn-primary btn-sm" type="button" data-act="seoRun">⚡ <span data-i18n="auto_run">Run SEO Audit</span></button>
+            <button class="btn btn-ghost btn-sm" type="button" data-act="hookSend" data-ctx="seo" data-i18n="auto_send">Send to n8n/Make</button>
+            <button class="btn btn-ghost btn-sm" type="button" data-act="autoSave" data-i18n="auto_save">Save config</button>
+          </div>
+          <div class="stage-row" id="seoaStages"></div>
+          <div id="seoaOut"></div>
+        </div>
+        <div class="card">
+          <h3 class="auto-h">💻 <span data-i18n="auto_code">AI Dev Workspace · Code Generation</span></h3>
+          <div class="field"><label class="label" for="cgModel" data-i18n="auto_model">Model</label>
+            <select class="select" id="cgModel"><option>openai:gpt-5.2-codex</option><option>anthropic:claude-sonnet</option><option>local:aider</option></select></div>
+          <div class="field"><label class="label" for="cgTask" data-i18n="auto_task">Code task (autonomous)</label>
+            <textarea class="textarea" id="cgTask" rows="4" placeholder="e.g. build a pricing calculator component with tests"></textarea></div>
+          <div class="field"><label class="label" for="cgEndpoint" data-i18n="auto_ep">Backend endpoint</label><input class="input" id="cgEndpoint" value="http://localhost:8787/api/codegen"></div>
+          <div class="btn-row">
+            <button class="btn btn-primary btn-sm" type="button" data-act="cgRun">✦ <span data-i18n="auto_gen">Generate Code</span></button>
+            <button class="btn btn-ghost btn-sm" type="button" data-act="autoSave" data-i18n="auto_save">Save config</button>
+          </div>
+          <div id="cgOut" class="out-box"></div>
+          <div class="label" data-i18n="auto_pipeline">Local agent pipeline</div>
+          <p class="auto-note" data-i18n-html="auto_pipeline_d">Aider / Aether configs live in <b>agent/</b> — <b>.aider.conf.yml</b>, <b>AGENTS.md</b>, <b>scripts/run-agent-pipeline.sh</b>. Endpoint boilerplate in <b>server/server.js</b>.</p>
+        </div>
+        <div class="card">
+          <h3 class="auto-h">▶️ <span data-i18n="auto_vid">Video Creation Automation</span></h3>
+          <div class="field"><label class="label" for="vidTopic" data-i18n="auto_vtopic">Video topic</label><input class="input" id="vidTopic" placeholder="e.g. 30s intro for a restaurant client"></div>
+          <div class="field"><label class="label" for="vidTpl" data-i18n="auto_vtpl">Template / provider</label>
+            <select class="select" id="vidTpl"><option>heygen:avatar-v3</option><option>invideo:template-pro</option><option>fiverr:intro-reel</option></select></div>
+          <div class="btn-row">
+            <button class="btn btn-primary btn-sm" type="button" data-act="vidRun">⚡ <span data-i18n="auto_vjob">Create Video Job</span></button>
+          </div>
+          <div class="chip-row" id="vidChips"></div>
+          <div id="vidOut" class="out-box"></div>
+          <div class="label" data-i18n="auto_trigger">Trigger workflow</div>
+          <p class="auto-note" data-i18n-html="auto_trigger_d">HeyGen / InVideo API placeholders via <b>POST /api/video-job</b> · n8n / Make listener at <b>POST /webhooks/n8n</b>.</p>
+        </div>
+      </div>
+      <div class="card reveal auto-lead">
+        <h3 class="auto-h">📋 <span data-i18n="auto_lead">AI SEO Audit Form — Lead Pipeline</span></h3>
+        <p class="auto-note" data-i18n="auto_lead_p">Client submits a URL → simulated background fetch → structured JSON analysis → n8n drafts the email report.</p>
+        <div class="g3">
+          <div class="field"><label class="label" for="seoFormUrl" data-i18n="auto_lurl">Website URL *</label><input class="input" id="seoFormUrl" placeholder="https://client-site.com"></div>
+          <div class="field"><label class="label" for="seoFormName" data-i18n="auto_lname">Lead name</label><input class="input" id="seoFormName" placeholder="Client name"></div>
+          <div class="field"><label class="label" for="seoFormEmail" data-i18n="auto_lemail">Lead email</label><input class="input" id="seoFormEmail" type="email" placeholder="client@email.com"></div>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary btn-sm" type="button" data-act="leadRun" data-i18n="auto_lrun">Run Audit &amp; Draft Report</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-act="leadCopy" data-i18n="auto_lcopy">Copy JSON</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-act="hookSend" data-ctx="lead" data-i18n="auto_send">Send to n8n/Make</button>
+        </div>
+        <div class="stage-row" id="seoFormStages"></div>
+        <pre class="json-box" id="seoFormOut">// structured JSON report renders here after the audit</pre>
+      </div>
+      <div class="card reveal">
+        <h3 class="auto-h">🧩 <span data-i18n="auto_int">Integration files (repository)</span></h3>
+        <div class="table-wrap"><table class="os-table" id="intTable"></table></div>
+      </div>
+    </section>
+
+    <!-- ================= SMART STUDIO ================= -->
+    <section class="section wrap" id="studio">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="16" data-i18n="st_title">Smart Studio</h2>
+          <p data-i18n="st_sub">Kanban board, focus timer and instant price quote — the daily-driver toolkit</p>
+        </div>
+      </div>
+      <div class="studio-grid reveal">
+        <div class="card">
+          <h3 class="auto-h">🗂️ <span data-i18n="st_kb">Kanban Board</span></h3>
+          <div class="kb-board" id="kbBoard"></div>
+        </div>
+        <div class="card">
+          <h3 class="auto-h">🍅 <span data-i18n="st_pomo">Pomodoro Focus</span></h3>
+          <div class="pomo">
+            <div class="pomo-time" id="pomoShow">25:00</div>
+            <div class="pomo-modes" id="pomoModes">
+              <button class="chip active" type="button" data-mode="work">⚡ 25m focus</button>
+              <button class="chip" type="button" data-mode="break">☕ 5m break</button>
+            </div>
+            <div class="btn-row btn-row-center">
+              <button class="btn btn-primary btn-sm" type="button" id="pomoToggle" data-i18n="st_start">Start</button>
+              <button class="btn btn-ghost btn-sm" type="button" id="pomoReset" data-i18n="st_reset">Reset</button>
+            </div>
+            <p class="auto-note" data-i18n="st_pomo_note">টাইমার চলাকালীন যেকোনো সেকশনে ঘুরে ঘুরে কাজ করুন — শেষ হলে জানিয়ে দেব।</p>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="auto-h">💲 <span data-i18n="st_quote">Instant Price Quote</span></h3>
+          <div class="field"><label class="label" for="qPages" data-i18n="st_pages">Pages</label><input class="input" id="qPages" type="number" min="1" value="3"></div>
+          <label class="check-row"><input type="checkbox" id="qSeo"> <span data-i18n="st_seo">SEO setup (+$250)</span></label>
+          <label class="check-row"><input type="checkbox" id="qRush"> <span data-i18n="st_rush">Rush delivery (+40%)</span></label>
+          <div class="q-total">≈ <span id="qTotal">$360</span></div>
+          <a class="btn btn-primary btn-sm q-wa" id="qWa" target="_blank" rel="noopener" data-i18n="st_wa">WhatsApp-এ পাঠান</a>
+          <p class="auto-note" data-i18n="st_quote_note">হিসাব: $১২০/পেজ + SEO $২৫০ + রাশ +৪০% — আনুমানিক বাজেট হিসেবে ব্যবহার করুন।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SETTINGS ================= -->
+    <section class="section wrap" id="settings">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="17" data-i18n="set_title">Settings</h2>
+          <p data-i18n="set_sub">Your data never leaves this device — back it up, tune appearance, install the app</p>
+        </div>
+      </div>
+      <div class="set-grid reveal">
+        <div class="card">
+          <h3 class="auto-h">🎨 <span data-i18n="set_look">Appearance &amp; accessibility</span></h3>
+          <div class="set-row">
+            <div><b data-i18n="set_theme">Theme</b><small id="setThemeNow">Dark mode</small></div>
+            <button class="btn btn-ghost btn-sm" type="button" id="setTheme" data-i18n="set_theme_btn">Toggle</button>
+          </div>
+          <div class="set-row">
+            <div><b data-i18n="set_lang">Language</b><small id="setLangNow">English</small></div>
+            <button class="btn btn-ghost btn-sm" type="button" id="setLang">বাংলা</button>
+          </div>
+          <div class="set-row">
+            <div><b data-i18n="set_motion">Reduce motion</b><small data-i18n="set_motion_d">Turn off decorative animations and smooth scrolling</small></div>
+            <label class="sw"><input type="checkbox" id="setMotion" aria-label="Reduce motion"><span class="sw-track"></span></label>
+          </div>
+          <div class="set-row">
+            <div><b data-i18n="set_keys">Keyboard shortcuts</b><small data-i18n="set_keys_d">Ctrl+K search · / quick find · Esc close</small></div>
+            <button class="btn btn-ghost btn-sm" type="button" id="setKeys" data-i18n="set_view">View</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="auto-h">💾 <span data-i18n="set_data">Data &amp; backup</span></h3>
+          <div class="set-block">
+            <div class="set-meta"><span data-i18n="set_storage">Local storage used</span><span id="stMeta">—</span></div>
+            <div class="st-bar"><i id="stBar" style="width:0%"></i></div>
+            <small class="st-note" id="stNote">—</small>
+          </div>
+          <div class="set-row">
+            <div><b data-i18n="set_last">Last backup</b><small id="stLast">No backup yet — export one now</small></div>
+            <button class="btn btn-primary btn-sm" type="button" id="stExport" data-i18n="set_export">Export</button>
+          </div>
+          <div class="set-row">
+            <div><b data-i18n="set_import_t">Restore from backup</b><small data-i18n="set_import_d">Import a Polash AI OS JSON backup file</small></div>
+            <label class="btn btn-ghost btn-sm" type="button">Import<input type="file" id="stImport" accept="application/json,.json" hidden></label>
+          </div>
+          <div class="set-row">
+            <div><b data-i18n="set_erase_t">Erase local data</b><small data-i18n="set_erase_d">Delete every note, prompt and setting on this device</small></div>
+            <button class="btn btn-ghost btn-sm" type="button" id="stErase" data-i18n="set_erase">Erase</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="auto-h">📲 <span data-i18n="set_app">App &amp; status</span></h3>
+          <div class="set-row">
+            <div><b data-i18n="set_install">Install app</b><small data-i18n="set_install_d">Add Polash AI OS to your home screen — works offline</small></div>
+            <button class="btn btn-primary btn-sm" type="button" id="stInstall" hidden data-i18n="set_install_btn">Install</button>
+          </div>
+          <div class="set-row">
+            <div><b data-i18n="set_online">Connection</b><small id="stNet">—</small></div>
+            <span class="chip" id="stNetPill">●</span>
+          </div>
+          <div class="set-row">
+            <div><b data-i18n="set_ver">Version</b><small>polash-ai-os-v3 · 12 designs · PWA</small></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="auto-h">🔗 <span data-i18n="set_links">Links</span></h3>
+          <div class="set-row"><div><b>Live site (v3)</b><small>mipolash-prog.github.io/polash-ai-os-v3</small></div>
+            <a class="btn btn-ghost btn-sm" href="https://mipolash-prog.github.io/polash-ai-os-v3/" target="_blank" rel="noopener">Open ↗</a></div>
+          <div class="set-row"><div><b>Original site (archive)</b><small>github.com/MIPolash-Prog/polash-ai-os-original</small></div>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/MIPolash-Prog/polash-ai-os-original" target="_blank" rel="noopener">Open ↗</a></div>
+          <div class="set-row"><div><b data-i18n="set_privacy">Privacy policy</b><small data-i18n="set_privacy_d">No data leaves your device</small></div>
+            <a class="btn btn-ghost btn-sm" href="__ROOT__privacy-policy.html">Open ↗</a></div>
+          <div class="set-row"><div><b>WhatsApp</b><small>+880 1723-328481</small></div>
+            <a class="btn btn-ghost btn-sm" href="https://wa.me/8801723328481" target="_blank" rel="noopener">Open ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DESIGN GALLERY ================= -->
+    <section class="section wrap" id="designs">
+      <div class="section-head reveal">
+        <div>
+          <h2 data-num="18" data-i18n="designs_title">12 designs</h2>
+          <p data-i18n="designs_sub">Same site, twelve different skins — pick the one that feels like you</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" type="button" id="cycleDesign">
+          <span data-i18n="designs_shuffle">Shuffle design</span> ⇄
+        </button>
+      </div>
+      <div class="preview-grid" id="previewGrid"></div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section wrap" id="contact">
+      <div class="contact card reveal">
+        <div class="contact-copy">
+          <span class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow2">Ready when you are</span></span>
+          <h2 data-i18n="contact_title">Let's build something great together</h2>
+          <p data-i18n="contact_sub">Projects, partnerships or a quick question — I usually reply within a few hours.</p>
+          <div class="channels">
+            <a class="chip" href="mailto:Polash@programmer.net">✉️ Polash@programmer.net</a>
+            <a class="chip" href="https://wa.me/8801723328481" target="_blank" rel="noopener">💬 WhatsApp</a>
+            <a class="chip" href="https://www.fiverr.com/website1_1" target="_blank" rel="noopener">Fiverr</a>
+            <a class="chip" href="https://www.upwork.com/freelancers/~01e2a611d178fd578d" target="_blank" rel="noopener">Upwork</a>
+            <a class="chip" href="https://www.linkedin.com/in/monjurul-islam-p-417782147" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="chip" href="https://github.com/MIPolash-Prog" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <ul class="reassure">
+            <li data-i18n="re_1">Free 20-minute intro call</li>
+            <li data-i18n="re_2">Written quote before work starts</li>
+            <li data-i18n="re_3">Fixed scope, clear deadlines</li>
+          </ul>
+        </div>
+        <form class="brief" id="briefForm" novalidate>
+          <label><span data-i18n="form_name">Your name</span>
+            <input type="text" id="fName" data-i18n-ph="form_name_ph" placeholder="e.g. Rahim" required>
+          </label>
+          <label><span data-i18n="form_type">Project type</span>
+            <select id="fType">
+              <option data-i18n="opt_web">Website</option>
+              <option data-i18n="opt_ai">AI tool / automation</option>
+              <option data-i18n="opt_seo">SEO</option>
+              <option data-i18n="opt_mkt">Digital marketing</option>
+              <option data-i18n="opt_yt">YouTube</option>
+              <option data-i18n="opt_other">Other</option>
+            </select>
+          </label>
+          <label><span data-i18n="form_msg">Tell me about your project</span>
+            <textarea id="fMsg" rows="4" data-i18n-ph="form_msg_ph" placeholder="Goal, deadline, budget range…" required></textarea>
+          </label>
+          <p class="form-note" id="formNote" hidden></p>
+          <div class="brief-actions">
+            <button class="btn btn-primary" type="submit" data-i18n="form_send">Open email draft</button>
+            <a class="btn btn-ghost" href="https://wa.me/8801723328481" target="_blank" rel="noopener" data-i18n="form_wa">Chat on WhatsApp</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Monjurul Islam Polash · <span data-i18n="footer_rights">All rights reserved.</span></span>
+      <nav class="foot-index" aria-label="Section index">
+        <a href="#start" data-i18n="nav_start">Start</a><a href="#tools" data-i18n="nav_tools">AI Tools</a><a href="#prompts" data-i18n="nav_prompts">Prompts</a><a href="#services" data-i18n="nav_services">Services</a><a href="#work" data-i18n="nav_work">Work</a><a href="#pricing" data-i18n="nav_pricing">Pricing</a><a href="#apps" data-i18n="nav_apps">Apps</a><a href="#time" data-i18n="nav_time">World Clock</a><a href="#grow" data-i18n="nav_grow">Learn &amp; Grow</a><a href="#blog" data-i18n="nav_blog">Insights</a><a href="#vault" data-i18n="nav_vault">Vault</a><a href="#workspace" data-i18n="nav_workspace">Workspace</a><a href="#youtube" data-i18n="nav_youtube">YouTube</a><a href="#aifree" data-i18n="nav_aifree">Free AI</a><a href="#automation" data-i18n="nav_automation">Automation</a><a href="#studio" data-i18n="nav_studio">Studio</a><a href="#settings" data-i18n="nav_settings">Settings</a><a href="#designs" data-i18n="nav_designs">Designs</a><a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <span class="footer-meta">Polash IT Solutions · Dhaka, Bangladesh</span>
+      <button class="to-top" id="toTop" type="button" aria-label="Back to top">↑ <span data-i18n="to_top">Top</span></button>
+    </div>
+  </footer>
+
+  <!-- ===== Command palette ===== -->
+  <div class="palette" id="palette" hidden>
+    <div class="palette-box card" role="dialog" aria-modal="true" aria-label="Search">
+      <div class="palette-head">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" id="paletteInput" data-i18n-ph="palette_ph" placeholder="Search sections, tools, actions…" autocomplete="off" aria-label="Search">
+        <button class="icon-btn ghost-mini" id="paletteClose" type="button" aria-label="Close">✕</button>
+      </div>
+      <ul id="paletteList" class="palette-list" role="listbox"></ul>
+      <div class="palette-foot" data-i18n="palette_hint">↑↓ navigate · Enter open · Esc close</div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>

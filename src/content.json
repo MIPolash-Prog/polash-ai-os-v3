@@ -1,0 +1,1605 @@
+{
+ "tools": [
+  {
+   "n": "ChatGPT",
+   "cat": "general",
+   "cat_bn": "চ্যাট",
+   "url": "https://chatgpt.com",
+   "free": "Free chat, images & voice (capped)",
+   "best": "সব কাজের অলরাউন্ডার",
+   "d": "2026-এর আগস্ট থেকে টেক্সট চ্যাটে ক্যাপ নেই; ছবি+ভয়েস (সীমিত)"
+  },
+  {
+   "n": "Claude",
+   "cat": "general",
+   "cat_bn": "চ্যাট",
+   "url": "https://claude.ai",
+   "free": "Free messages (rolling limit)",
+   "best": "লেখা, বড় ডকুমেন্ট, বিশ্লেষণ",
+   "d": "পরিষ্কার লেখা, বড় ডকুমেন্ট; ~15–40 মেসেজ/উইন্ডো ক্যাপ"
+  },
+  {
+   "n": "Google Gemini",
+   "cat": "general",
+   "cat_bn": "চ্যাট",
+   "url": "https://gemini.google.com",
+   "free": "Flash model — very generous",
+   "best": "দৈনিক ব্যবহার, Gmail/Docs",
+   "d": "Flash মডেল প্রায় আনলিমিটেড"
+  },
+  {
+   "n": "DeepSeek",
+   "cat": "general",
+   "cat_bn": "চ্যাট",
+   "url": "https://chat.deepseek.com",
+   "free": "Free, no hard cap",
+   "best": "কোড, গণিত, যুক্তি",
+   "d": "অ্যাকাউন্ট ছাড়াই, হার্ড ক্যাপ নেই"
+  },
+  {
+   "n": "Microsoft Copilot",
+   "cat": "general",
+   "cat_bn": "চ্যাট",
+   "url": "https://copilot.microsoft.com",
+   "free": "Free with Microsoft account",
+   "best": "Windows/Edge, ওয়েব সার্চ",
+   "d": ""
+  },
+  {
+   "n": "Meta AI",
+   "cat": "general",
+   "cat_bn": "চ্যাট",
+   "url": "https://www.meta.ai",
+   "free": "Free in WhatsApp/Instagram/Facebook",
+   "best": "ক্যাজুয়াল চ্যাট, ছবি",
+   "d": ""
+  },
+  {
+   "n": "Grok",
+   "cat": "general",
+   "cat_bn": "চ্যাট",
+   "url": "https://grok.com",
+   "free": "Limited free messages",
+   "best": "রিয়েল-টাইম X (Twitter) তথ্য",
+   "d": ""
+  },
+  {
+   "n": "Perplexity",
+   "cat": "research",
+   "cat_bn": "রিসার্চ",
+   "url": "https://www.perplexity.ai",
+   "free": "Free searches, limited Pro/day",
+   "best": "সোর্সসহ রিসার্চ ও ফ্যাক্ট-চেক",
+   "d": "সোর্স-সহ রিসার্চ"
+  },
+  {
+   "n": "OpenCode",
+   "cat": "agent",
+   "cat_bn": "কোডিং এজেন্ট",
+   "url": "https://opencode.ai",
+   "free": "Open source + free Zen models",
+   "best": "টার্মিনাল কোডিং এজেন্ট (সেরা ফ্রি)",
+   "d": "ফ্রি Zen মডেলসহ ওপেন-সোর্স — বর্তমানে সেরা ফ্রি অলরাউন্ড এজেন্ট"
+  },
+  {
+   "n": "Google Antigravity",
+   "cat": "agent",
+   "cat_bn": "কোডিং এজেন্ট",
+   "url": "https://antigravity.google",
+   "free": "Free Individual plan (weekly limits)",
+   "best": "Google-র এজেন্ট IDE",
+   "d": "ফ্রি Individual প্ল্যান (সাপ্তাহিক লিমিট) — Gemini CLI-র ফ্রি টিয়ার 2026-এর জুনে বন্ধ, এটাই Google-র পথ"
+  },
+  {
+   "n": "Kilo Code",
+   "cat": "agent",
+   "cat_bn": "কোডিং এজেন্ট",
+   "url": "https://kilocode.ai",
+   "free": "Free models, no card needed",
+   "best": "VS Code কোডিং এজেন্ট",
+   "d": "কার্ড ছাড়াই ফ্রি মডেল — VS Code-এ শুরু করা সহজ"
+  },
+  {
+   "n": "Cline",
+   "cat": "agent",
+   "cat_bn": "কোডিং এজেন্ট",
+   "url": "https://Cline.bot",
+   "free": "Open source (own API key)",
+   "best": "VS Code অটোনোমাস এজেন্ট",
+   "d": "ওপেন-সোর্স, নিজের API key লাগে — সবচেয়ে পরীক্ষিত ইন-এডিটর এজেন্ট"
+  },
+  {
+   "n": "Aider",
+   "cat": "agent",
+   "cat_bn": "কোডিং এজেন্ট",
+   "url": "https://aider.chat",
+   "free": "Open source (own API key/local)",
+   "best": "CLI কোডিং, Git-বান্ধব",
+   "d": ""
+  },
+  {
+   "n": "Continue",
+   "cat": "agent",
+   "cat_bn": "কোডিং এজেন্ট",
+   "url": "https://www.continue.dev",
+   "free": "Open source",
+   "best": "VS Code/JetBrains, লোকাল মডেল",
+   "d": ""
+  },
+  {
+   "n": "Cursor",
+   "cat": "agent",
+   "cat_bn": "কোডিং এজেন্ট",
+   "url": "https://cursor.com",
+   "free": "Hobby plan (limited agent)",
+   "best": "AI-নেটিভ কোড এডিটর",
+   "d": "Hobby প্ল্যানে সীমিত ফ্রি Agent request — AI-এডিটর অভিজ্ঞতা"
+  },
+  {
+   "n": "GitHub Copilot",
+   "cat": "agent",
+   "cat_bn": "কোডিং এজেন্ট",
+   "url": "https://github.com/features/copilot",
+   "free": "2,000 completions + 50 chat/mo",
+   "best": "GitHub ইকোসিস্টেম",
+   "d": "মাসে 2,000 completion + 50 chat — GitHub ব্যবহারকারীদের জন্য"
+  },
+  {
+   "n": "Muse",
+   "cat": "agent",
+   "cat_bn": "কোডিং এজেন্ট",
+   "url": "https://github.com/openai/codex",
+   "free": "Included in ChatGPT plans (limited)",
+   "best": "OpenAI-র কোডিং এজেন্ট",
+   "d": ""
+  },
+  {
+   "n": "AIxploria",
+   "cat": "research",
+   "cat_bn": "রিসার্চ",
+   "url": "https://www.aixploria.com/en/categories-ai/",
+   "free": "Free AI tools directory (categories)",
+   "best": "নতুন AI টুল খোঁজা ও ক্যাটাগরি-ভিত্তিক তুলনা",
+   "d": "হাজারো AI টুলের ক্যাটাগরি-ভিত্তিক ডিরেক্টরি — নতুন টুল খুঁজতে সেরা"
+  },
+  {
+   "n": "Futurepedia",
+   "cat": "research",
+   "cat_bn": "রিসার্চ",
+   "url": "https://www.futurepedia.io",
+   "free": "Free AI tools directory + newsletter",
+   "best": "নতুন AI টুল ও আপডেটের খোঁজ",
+   "d": "জনপ্রিয় AI টুল ডিরেক্টরি — নতুন টুলের খোঁজে"
+  },
+  {
+   "n": "There's An AI For That",
+   "cat": "research",
+   "cat_bn": "রিসার্চ",
+   "url": "https://theresanaiforthat.com",
+   "free": "Free directory — an AI for every task",
+   "best": "কাজ ধরে AI টুল খোঁজা",
+   "d": "যেকোনো কাজের জন্য AI আছে কিনা — কাজ লিখলেই সাজেশন"
+  }
+ ],
+ "prompts": [
+  {
+   "id": "pr1",
+   "cat": "SEO",
+   "title": "Full site audit prompt",
+   "body": "You are a senior technical SEO auditor. Audit the website {site} for a {niche} business. Output: (1) top 10 technical issues ranked by impact, (2) on-page fixes for the top 5 pages, (3) a 30-day content plan around {keywords}, (4) 5 white-hat link ideas. Be specific — no generic advice."
+  },
+  {
+   "id": "pr2",
+   "cat": "SEO",
+   "title": "Keyword cluster builder",
+   "body": "Act as an SEO strategist. Cluster these keywords into topic groups: {keywords}. For each cluster give: pillar page idea, 5 supporting articles, search intent, and a suggested internal link structure. Output as a table."
+  },
+  {
+   "id": "pr3",
+   "cat": "SEO",
+   "title": "Title & meta rewriter",
+   "body": "Rewrite the title and meta description for {url} targeting \"{keyword}\". Constraints: title ≤ 60 chars with the keyword near the front, meta ≤ 155 chars with a clear benefit + CTA. Give 3 variants: safe, bold, and question-style."
+  },
+  {
+   "id": "pr4",
+   "cat": "Marketing",
+   "title": "Client proposal opener",
+   "body": "Write a freelance proposal opener for {project} on {platform}. First 2 lines must show I read their brief and name their #1 pain point. Then: 1 relevant result, 1-line approach, and a question that moves the conversation to a call. Max 120 words. Confident, zero fluff."
+  },
+  {
+   "id": "pr5",
+   "cat": "Marketing",
+   "title": "Offer & pricing psychology",
+   "body": "You are a pricing consultant. I sell {service} to {audience}. Design 3 tiers (entry / core / premium) with anchor pricing, what each includes, and the one-sentence \"best for\" line. Explain the psychology of the middle tier in 2 lines."
+  },
+  {
+   "id": "pr6",
+   "cat": "Marketing",
+   "title": "Follow-up email that converts",
+   "body": "Write a 3-touch follow-up sequence (Day 1 / Day 4 / Day 10) for a lead who saw my proposal for {service} but has not replied. Each email ≤ 90 words. Touch 2 adds a small case-study proof point; touch 3 is a graceful \"close the file?\" nudge."
+  },
+  {
+   "id": "pr7",
+   "cat": "Coding",
+   "title": "Bug fix protocol",
+   "body": "You are a pair programmer. Given this error and code: {paste}. Steps: (1) explain the root cause in 2 sentences, (2) the minimal fix, (3) an edge-case test I should add, (4) how to prevent this class of bug. Prefer standard library solutions."
+  },
+  {
+   "id": "pr8",
+   "cat": "Coding",
+   "title": "Code review checklist",
+   "body": "Review this code like a staff engineer: {paste}. Score 1-10 on readability, correctness, and performance. List top 3 issues with concrete rewrites. Then name one thing done well. Be direct but kind."
+  },
+  {
+   "id": "pr9",
+   "cat": "Coding",
+   "title": "API integration planner",
+   "body": "Plan an integration with {api} for a feature that does {feature}. Output: auth flow, the 3 endpoints I need, request/response shapes, error cases + retry strategy, and a 5-step build order. No code yet — architecture only."
+  },
+  {
+   "id": "pr10",
+   "cat": "Teaching",
+   "title": "45-minute lesson plan",
+   "body": "Create a 45-minute lesson plan for {topic} at {level}. Structure: 5-min hook, 15-min concept (with 2 analogies), 15-min guided practice, 8-min independent task, 2-min exit ticket. Include 3 common student mistakes and how to pre-empt them."
+  },
+  {
+   "id": "pr11",
+   "cat": "Teaching",
+   "title": "Quiz generator",
+   "body": "Generate a {count}-question quiz on {topic} for {level}: 60% multiple choice, 20% short answer, 20% applied problem. Provide an answer key with 1-line explanations. Difficulty: 2 easy, 2 medium, 1 hard."
+  },
+  {
+   "id": "pr12",
+   "cat": "Teaching",
+   "title": "Explain it 3 ways",
+   "body": "Explain {concept} three ways: (1) to a 12-year-old with a sports analogy, (2) to a college student with the formal definition, (3) to a professional with a real-world trade-off. Each version ≤ 120 words."
+  },
+  {
+   "id": "pr13",
+   "cat": "YouTube",
+   "title": "Script with scroll-stopping hook",
+   "body": "Write a {duration} YouTube script for \"{title}\" in the {niche} niche. First 3 lines = hook (curiosity + stakes). Then 3-act story with an open loop at the midpoint, on-screen text cues in brackets, and a soft CTA. Tone: {tone}."
+  },
+  {
+   "id": "pr14",
+   "cat": "YouTube",
+   "title": "Title & thumbnail duo",
+   "body": "For a video about {topic} in {niche}: give 10 titles (mix of curiosity, listicle, and negative-framing) ≤ 55 chars each. Then describe 3 thumbnail concepts: focal point, text overlay (≤ 4 words), colors, and facial expression if a face is used."
+  },
+  {
+   "id": "pr15",
+   "cat": "YouTube",
+   "title": "Shorts repurposing engine",
+   "body": "Turn this long-form content into a 45-second Short: {paste}. Structure: 1s visual hook, 3 beats of value, loopable ending. Write the script, caption, 5 hashtags, and the exact frame where the pattern interrupt happens."
+  },
+  {
+   "id": "pr16",
+   "cat": "Research",
+   "title": "Competitor teardown",
+   "body": "Analyze competitor {competitor} for my {business}. Output: positioning statement, top 3 traffic plays, offer/pricing observations, what they under-serve, and 2 angles I can own this month. Sources-first: note what you assumed."
+  },
+  {
+   "id": "pr17",
+   "cat": "Research",
+   "title": "Market summary brief",
+   "body": "Write a 1-page market brief on {market}: size signals, top 5 players, buyer pains (as quotes), pricing norms, and 3 underserved niches. Format as an executive brief a client can read in 3 minutes."
+  },
+  {
+   "id": "pr18",
+   "cat": "Research",
+   "title": "Assumptions-first answer",
+   "body": "Answer this like a consultant: {question}. Before answering, list ≤ 3 assumptions. Then: the direct answer, the strongest counter-argument, and what data would change your mind."
+  },
+  {
+   "id": "pr19",
+   "cat": "Writing",
+   "title": "Landing page copy",
+   "body": "Write landing page copy for {product} aimed at {audience}. Sections: hero (headline + subhead + CTA), 3 benefit blocks (with proof placeholder), objection handler, social proof template, final CTA. Voice: confident consultant, no hype words."
+  },
+  {
+   "id": "pr20",
+   "cat": "Writing",
+   "title": "LinkedIn post system",
+   "body": "Write 3 LinkedIn posts on {topic} in my voice (direct, practical, first-person). Post 1: contrarian take. Post 2: mini case study with numbers. Post 3: actionable framework (5 lines). Each with a hook line and a question CTA. ≤ 220 words each."
+  },
+  {
+   "id": "pr21",
+   "cat": "Writing",
+   "title": "Rewrite for clarity",
+   "body": "Rewrite this text to be clearer and stronger: {paste}. Rules: ≤ 15 words per sentence, active voice, cut filler by 30%, keep my meaning exactly. Then show a 3-bullet diff of what you changed and why."
+  },
+  {
+   "id": "pr22",
+   "cat": "Writing",
+   "title": "Email that gets replies",
+   "body": "Write a cold email to {recipient} about {offer}. ≤ 130 words. Subject line options ×3 (curiosity / benefit / name-drop). Body: 1-line relevance, 1 proof point, 1 easy question. No \"I hope this finds you well\"."
+  },
+  {
+   "id": "pr23",
+   "cat": "YouTube",
+   "title": "Content calendar month",
+   "body": "Build a 30-day content calendar for {channel} in {niche}. Mix: 60% shorts, 25% long-form, 15% community posts. For each item give: title/hook, format, publish day, and one growth tactic. Output as a weekly table."
+  },
+  {
+   "id": "pr24",
+   "cat": "Marketing",
+   "title": "Fiverr gig that ranks",
+   "body": "Optimize my Fiverr gig for {service}. Give: 3 title options (keyword-front, ≤ 80 chars), search tags ×5, description (FAQ-style, 3 packages with prices), and 3 gig-image text concepts. Mirror top-seller patterns but do not copy."
+  }
+ ],
+ "profile": {
+  "name": "Monjurul Islam Polash",
+  "short": "Polash",
+  "roles": [
+   "Digital Marketer",
+   "SEO Specialist",
+   "Web Developer",
+   "Virtual Assistant",
+   "YouTube Creator",
+   "Teacher"
+  ],
+  "city": "Dhaka, Bangladesh",
+  "bio": "I am Monjurul Islam Polash, a freelancer in Dhaka. For more than five years I have helped businesses grow online with marketing, search optimization, websites and day-to-day admin support. My goal is simple: deliver results that go beyond what the client asked for. I also run a network of YouTube channels and I teach, so I explain my work in plain words.",
+  "email": "Polash@programmer.net",
+  "email2": "Polash@tech-center.com",
+  "phone": "+880 1723-328481",
+  "whatsapp": "https://wa.me/8801723328481"
+ },
+ "cases": [
+  {
+   "tag": "SEO · Saudi Arabia",
+   "t": "Full SEO strategy for “Ajwa dates price in KSA”",
+   "client": "Delights Oasis (delightsoasis.sa) · Fiverr buyer galrawi",
+   "problem": "The buyer would only approve work after seeing one full plan for a single keyword: on-page, off-page, local SEO and backlinks from high-authority sites only. His site had thin content for the keyword and a lot of technical clutter.",
+   "did": [
+    "Audited the site with Semrush and Siteliner: 24% duplicate content, 41 broken internal links, 21 duplicate title tags, 17 duplicate meta descriptions, 39 broken links, 53% of pages without a canonical tag.",
+    "Picked the page to rank and wrote an on-page change sheet for titles, meta text and content.",
+    "Compared the top 10 ranking pages (Lulu, Carrefour, Amazon.sa) for domain strength, backlinks and traffic.",
+    "Planned off-page work with a high PA/DA backlink sample list plus local SEO setup: Google Business Profile, Maps, Analytics and Search Console.",
+    "Built a 6-month keyword plan with six buyer keywords such as “Best dates in Saudi Arabia”."
+   ],
+   "got": "A written strategy covering on-page, off-page and local SEO, an on-page change sheet, a competitor table, a backlink sample sheet and the 6-month keyword plan."
+  },
+  {
+   "tag": "On-page SEO · 3 websites",
+   "t": "On-page SEO audit for three websites",
+   "client": "10spotusa.com · jashimuddinpoly.edu.bd · jashimuddinmats.com",
+   "problem": "Three sites needed their key pages matched to one clear search phrase each: a US liquidation store, a polytechnic institute in Jamalpur and a medical assistant training institute.",
+   "did": [
+    "Chose a target keyword and URL for each site, such as “best polytechnic institute in Jamalpur”.",
+    "Wrote the page title within 65 characters and the meta description within 156 characters.",
+    "Prepared matching content, image alt text and H1 heading for every page, all in one audit sheet."
+   ],
+   "got": "One on-page audit report with ready-to-paste titles, meta descriptions, content, image alt text and H1 tags for each website."
+  }
+ ],
+ "pricing": [
+  {
+   "t": "Quick task",
+   "p": "From $100",
+   "d": "One clear job, delivered fast: a site audit, a Google Ads setup, a logo or a data cleanup.",
+   "f": [
+    "Scope and price agreed first",
+    "One round of revisions included",
+    "Delivery in days, not weeks"
+   ]
+  },
+  {
+   "t": "Monthly partner",
+   "p": "From $500 / month",
+   "d": "Ongoing SEO, ads, social media or admin support, with a regular plan and report.",
+   "f": [
+    "A monthly plan with clear goals",
+    "A progress report each month",
+    "Quick replies on WhatsApp"
+   ]
+  },
+  {
+   "t": "Full project",
+   "p": "From $700",
+   "d": "A website, an online store or a multi-channel campaign, from the first brief to launch.",
+   "f": [
+    "A plan with milestones",
+    "Payments tied to milestones",
+    "Help after launch"
+   ]
+  }
+ ],
+ "process": [
+  {
+   "t": "Brief",
+   "d": "You share the goal, budget and deadline. I reply with scope and price."
+  },
+  {
+   "t": "Plan",
+   "d": "A short plan with milestones, so you know what arrives and when."
+  },
+  {
+   "t": "Build",
+   "d": "Work happens in small steps and you see progress along the way."
+  },
+  {
+   "t": "Deliver",
+   "d": "Handover of the finished work, and help after launch."
+  }
+ ],
+ "reviews": [
+  {
+   "q": "Monjurul is the best freelancer ever I have seen. He is an expert and provides quality work. I will work with him more in the near future.",
+   "n": "Foreda Y.",
+   "m": "Bangladesh · Jul 2022",
+   "p": "Facebook marketing"
+  },
+  {
+   "q": "Monjurul did an excellent job on my project. Highly recommend. He is professional, diligent and gives 100%.",
+   "n": "Amy C.",
+   "m": "United States · Apr 2022",
+   "p": "Teams/Zoom meeting participant"
+  },
+  {
+   "q": "I hired Polash to help me develop a new Facebook page and private group, and market LIVE Facebook events. He provided professional services and completed all tasks timely. I highly recommend Polash for your needs.",
+   "n": "Cheryl P.",
+   "m": "Upwork, verified · Mar 2022",
+   "p": "Facebook page, group & LIVE event marketing"
+  }
+ ],
+ "channels": [
+  {
+   "id": "usa-new",
+   "flag": "🇺🇸",
+   "name": "USA — New Hub",
+   "region": "United States",
+   "niche": "1-minute trending & viral shorts",
+   "subs": "12.4K",
+   "videos": "320",
+   "views": "1.2M",
+   "lang": "English",
+   "status": "active"
+  },
+  {
+   "id": "usa-legacy",
+   "flag": "🇺🇸",
+   "name": "USA — Legacy Hub",
+   "region": "United States",
+   "niche": "5-minute cinematic long-form documentaries",
+   "subs": "8.9K",
+   "videos": "148",
+   "views": "980K",
+   "lang": "English",
+   "status": "active"
+  },
+  {
+   "id": "uk",
+   "flag": "🇬🇧",
+   "name": "United Kingdom",
+   "region": "UK",
+   "niche": "Shorts and long videos",
+   "subs": "6.1K",
+   "videos": "210",
+   "views": "640K",
+   "lang": "English",
+   "status": "active"
+  },
+  {
+   "id": "au",
+   "flag": "🇦🇺",
+   "name": "Australia",
+   "region": "AU",
+   "niche": "Shorts and long videos",
+   "subs": "4.7K",
+   "videos": "186",
+   "views": "510K",
+   "lang": "English",
+   "status": "active"
+  },
+  {
+   "id": "jp",
+   "flag": "🇯🇵",
+   "name": "Japan",
+   "region": "JP",
+   "niche": "Shorts and long videos",
+   "subs": "5.3K",
+   "videos": "174",
+   "views": "720K",
+   "lang": "Japanese",
+   "status": "active"
+  },
+  {
+   "id": "de",
+   "flag": "🇩🇪",
+   "name": "Germany",
+   "region": "DE",
+   "niche": "Shorts and long videos",
+   "subs": "4.2K",
+   "videos": "168",
+   "views": "460K",
+   "lang": "German",
+   "status": "active"
+  },
+  {
+   "id": "es",
+   "flag": "🇪🇸",
+   "name": "Spain & Latin America",
+   "region": "ES",
+   "niche": "Shorts and long videos",
+   "subs": "5.8K",
+   "videos": "192",
+   "views": "690K",
+   "lang": "Spanish",
+   "status": "active"
+  },
+  {
+   "id": "ch",
+   "flag": "🇨🇭",
+   "name": "Switzerland",
+   "region": "CH",
+   "niche": "Shorts and long videos",
+   "subs": "3.4K",
+   "videos": "152",
+   "views": "380K",
+   "lang": "English",
+   "status": "active"
+  },
+  {
+   "id": "nl",
+   "flag": "🇳🇱",
+   "name": "Netherlands",
+   "region": "NL",
+   "niche": "Shorts and long videos",
+   "subs": "3.9K",
+   "videos": "158",
+   "views": "420K",
+   "lang": "English",
+   "status": "active"
+  },
+  {
+   "id": "no",
+   "flag": "🇳🇴",
+   "name": "Norway",
+   "region": "NO",
+   "niche": "Shorts and long videos",
+   "subs": "2.8K",
+   "videos": "140",
+   "views": "310K",
+   "lang": "English",
+   "status": "active"
+  },
+  {
+   "id": "ae",
+   "flag": "🇦🇪",
+   "name": "United Arab Emirates",
+   "region": "AE",
+   "niche": "Shorts and long videos",
+   "subs": "4.5K",
+   "videos": "166",
+   "views": "530K",
+   "lang": "English",
+   "status": "active"
+  },
+  {
+   "id": "bd",
+   "flag": "🇧🇩",
+   "name": "Bangladesh",
+   "region": "BD",
+   "niche": "Shorts and long videos",
+   "subs": "7.2K",
+   "videos": "224",
+   "views": "890K",
+   "lang": "Bangla",
+   "status": "active"
+  },
+  {
+   "id": "relax",
+   "flag": "🌌",
+   "name": "Mystic Globe Relaxing",
+   "region": "Global",
+   "niche": "Soundless ambient loops — 30 min to 3 hours",
+   "subs": "15.6K",
+   "videos": "96",
+   "views": "2.4M",
+   "lang": "No voice",
+   "status": "active"
+  }
+ ],
+ "guides": [
+  {
+   "t": "SEO checklist for a new website",
+   "s": "Seven small steps that matter most in the first months.",
+   "steps": [
+    "Pick one main keyword for each page and use it in the title, the first heading and the first paragraph.",
+    "Write a page title of about 60 characters and a description of about 155 that tells people why to click.",
+    "Make the site fast and easy on a phone, then add it to Google Search Console.",
+    "Submit a sitemap in Search Console and fix the pages it marks as errors.",
+    "Earn links by being useful: guides, tools and real local listings. Do not buy links."
+   ]
+  },
+  {
+   "t": "Your first Google Ads campaign",
+   "s": "Start small, measure, then spend more on what works.",
+   "steps": [
+    "Choose one goal, such as calls, form leads or sales, and set up conversion tracking before you spend.",
+    "Start with a small daily budget and a few tightly related keywords.",
+    "Begin with exact and phrase match, and add negative keywords from the search terms report.",
+    "Write ads that repeat the words people searched, and send them to a page about exactly that.",
+    "Review every week: pause what wastes money and move budget to what converts."
+   ]
+  },
+  {
+   "t": "Freelance safely and get paid",
+   "s": "Simple habits that protect your time and your money.",
+   "steps": [
+    "Check the client: a real company site, reviews, and a verified payment method on the platform.",
+    "Keep the chat and the payment inside the platform until a contract exists.",
+    "Agree scope, deadline, revisions and price in writing before you start.",
+    "For bigger work, split it into milestones and take an advance or a payment for each one.",
+    "Never pay to get a job, and never accept a cheque or an overpayment you are asked to send back."
+   ]
+  },
+  {
+   "t": "A proposal that wins",
+   "s": "Five lines that make a client choose you.",
+   "steps": [
+    "Read the job post twice and answer exactly what it asks.",
+    "Open with their problem, not your biography.",
+    "Show one relevant sample or result.",
+    "Give a clear plan, a timeline and a price or a range.",
+    "End with one easy next step, such as a short call."
+   ]
+  },
+  {
+   "t": "Pick the right AI tool",
+   "s": "Spend ten minutes choosing and save hours later.",
+   "steps": [
+    "Start from the job: text, image, video, voice, code or research.",
+    "Test the free plan on a real task from your work, not a demo.",
+    "Check the licence for commercial use and the privacy rules before you upload client data.",
+    "Always check the facts and numbers an AI gives you.",
+    "Keep two or three tools you know well instead of chasing every new one."
+   ]
+  },
+  {
+   "t": "YouTube channel growth basics",
+   "s": "What to fix first when a channel is not growing.",
+   "steps": [
+    "Give each channel one topic and one audience.",
+    "Put your effort into the title, the thumbnail and the first 15 seconds.",
+    "Publish on a steady schedule you can really keep.",
+    "Read the analytics, especially click-through and retention, and fix the weakest one.",
+    "Follow the YouTube policies on reused content, and label realistic AI-made content the way YouTube asks."
+   ]
+  }
+ ],
+ "blog": [
+  {
+   "id": "seo-checklist",
+   "tag": "SEO",
+   "t": "The on-page SEO checklist I use on every site",
+   "date": "Jan 2026",
+   "mins": 6,
+   "ex": "One page, one keyword, one intent. The exact order I audit titles, content, links and technical clutter before touching off-page SEO.",
+   "body": "<div class=\"post-body\"><p>Most sites do not have a traffic problem — they have a clarity problem. Search engines need one page, one keyword and one clear intent. This is the checklist I run before any off-page work.</p><h3>1. Pick one target per page</h3><p>Write down the single search phrase that page should win. If two pages compete for the same phrase, merge them or change one. Cannibalisation is the quietest way to lose rankings.</p><h3>2. Fix the title and meta first</h3><ul><li>Title under 65 characters, keyword near the front.</li><li>Meta description under 156 characters, written like ad copy.</li><li>One H1 that matches the promise of the title.</li></ul><h3>3. Audit the boring technical stuff</h3><p>Duplicate titles, missing canonicals, broken internal links and thin pages. In one recent audit these four issues covered 24% of the site. Fix them before buying a single backlink.</p><h3>4. Match content to intent</h3><p>A buyer searching “price in KSA” needs a table, availability and delivery — not an 800-word history of dates. Read the top ten results and give people what they came for, better.</p><h3>5. Then think about links</h3><p>Only after the page is clear and crawlable should you plan backlinks, local SEO and a six-month keyword map. Tools change; the order does not.</p><blockquote>If a page cannot be explained in one sentence, it is not ready to rank.</blockquote></div>"
+  },
+  {
+   "id": "ai-stack-2026",
+   "tag": "AI Tools",
+   "t": "My 2026 AI stack for solo freelancers",
+   "date": "Feb 2026",
+   "mins": 7,
+   "ex": "The small set of AI tools I actually keep open every day — for research, writing, design, video and client communication.",
+   "body": "<div class=\"post-body\"><p>There are 500+ AI tools in this OS, but a working day only needs a handful. The goal is not to collect tools — it is to remove friction between an idea and a delivered file.</p><h3>Research and thinking</h3><p>Perplexity for sourced answers, Google Trends for demand, and a notebook for the questions I want to keep asking. AI is best at widening the option space, not making the final call.</p><h3>Writing and delivery</h3><p>Claude for long briefs and structured documents, ChatGPT for fast drafts and rewrites. I always edit for voice: clients hire a person, not a template.</p><h3>Design and video</h3><p>Figma with AI plugins for layouts, Canva for fast social sets, and an AI voice tool for drafts before recording the final narration. Thumbnails are still made by hand — CTR is a design skill.</p><h3>Operations</h3><p>Notion for project state, a simple CRM for follow-ups, and WhatsApp for the last mile. Automate the reporting, not the relationship.</p><p>The rule: if a tool has not earned a place in the weekly workflow, it does not belong in the stack.</p></div>"
+  },
+  {
+   "id": "first-client",
+   "tag": "Freelancing",
+   "t": "How I landed my first international client",
+   "date": "Mar 2026",
+   "mins": 5,
+   "ex": "No connections, no portfolio, no reviews. The boring sequence of skills, samples and small wins that actually worked.",
+   "body": "<div class=\"post-body\"><p>My first international client did not come from a viral post. It came from a small, specific offer and proof that I could deliver it.</p><h3>1. Choose a narrow problem</h3><p>“Digital marketing” is hard to buy. “Facebook page setup, group and LIVE event marketing” is easy to buy. Narrow offers get replies because the buyer recognises their own problem.</p><h3>2. Build proof before you need it</h3><p>Two sample projects, documented properly, beat ten screenshots. Show the problem, the work and the result in one page.</p><h3>3. Write proposals like a diagnosis</h3><p>Open with what you noticed about their business, then a short plan, then the price. No life story, no copy-paste template.</p><h3>4. Over-deliver on the first job</h3><p>Deliver early, explain what you did, and leave the client with something they can reuse. Reviews and referrals come from that last step.</p><p>Slow at the start, compounding later. That is the whole trick.</p></div>"
+  },
+  {
+   "id": "youtube-system",
+   "tag": "YouTube",
+   "t": "Running 13 channels without burning out",
+   "date": "Apr 2026",
+   "mins": 8,
+   "ex": "The reusable pipeline behind the Mystic Globe Docs ecosystem — research, script, voice, visuals, edit and publish as one system.",
+   "body": "<div class=\"post-body\"><p>Thirteen channels sounds like thirteen times the work. It is not — if the workflow is built once and reused for every market.</p><h3>One pipeline, many languages</h3><p>Research, script, voice, visuals, edit, thumbnail, publish. Every channel runs the same eight steps; only the language, timezone and examples change.</p><h3>Batch by stage, not by channel</h3><p>Write scripts for the week in one sitting, then record all narration, then edit all videos. Context switching is the real cost, not the work itself.</p><h3>Design for retention first</h3><p>The hook decides the video. The first 15 seconds, the thumbnail and the title are the product. Everything after that is craft.</p><h3>Measure, then repeat</h3><p>CTR, average view duration and returning viewers. Double down on formats that retain; retire the rest without drama.</p><p>A channel is a system, not a performance. Build the system and the output becomes calm.</p></div>"
+  }
+ ],
+ "learn": {
+  "platforms": [
+   {
+    "id": "w3schools",
+    "n": "W3Schools",
+    "u": "https://www.w3schools.com",
+    "d": "Web development references & try-it editors"
+   },
+   {
+    "id": "freecodecamp",
+    "n": "freeCodeCamp",
+    "u": "https://www.freecodecamp.org",
+    "d": "Free certified coding curriculum"
+   },
+   {
+    "id": "coursera",
+    "n": "Coursera",
+    "u": "https://www.coursera.org",
+    "d": "University courses & professional certificates"
+   },
+   {
+    "id": "udemy",
+    "n": "Udemy",
+    "u": "https://www.udemy.com",
+    "d": "Practical marketplace courses"
+   },
+   {
+    "id": "edx",
+    "n": "edX",
+    "u": "https://www.edx.org",
+    "d": "Academic courses from top universities"
+   },
+   {
+    "id": "mdn",
+    "n": "MDN Web Docs",
+    "u": "https://developer.mozilla.org",
+    "d": "The web platform reference"
+   },
+   {
+    "id": "jsinfo",
+    "n": "JavaScript.info",
+    "u": "https://javascript.info",
+    "d": "The modern JavaScript tutorial"
+   }
+  ],
+  "groups": [
+   {
+    "t": "Lesson Planning",
+    "i": "note",
+    "tools": [
+     "MagicSchool",
+     "Khanmigo",
+     "Eduaide",
+     "Diffit",
+     "Planboard",
+     "CommonLit"
+    ]
+   },
+   {
+    "t": "Classroom Tools",
+    "i": "cap",
+    "tools": [
+     "Google Classroom",
+     "ClassDojo",
+     "Remind",
+     "Nearpod",
+     "Pear Deck",
+     "Edpuzzle"
+    ]
+   },
+   {
+    "t": "Quiz Tools",
+    "i": "check",
+    "tools": [
+     "Quizizz",
+     "Kahoot",
+     "Blooket",
+     "Gimkit",
+     "Formative",
+     "Socrative"
+    ]
+   },
+   {
+    "t": "Exam Tools",
+    "i": "shield",
+    "tools": [
+     "Turnitin",
+     "Gradescope",
+     "Proctorio",
+     "Google Forms",
+     "Microsoft Forms",
+     "Cambridge Quiz"
+    ]
+   },
+   {
+    "t": "Student Resources",
+    "i": "book",
+    "tools": [
+     "Khan Academy",
+     "ReadWorks",
+     "Duolingo",
+     "Quizlet",
+     "Wolfram Alpha",
+     "Desmos"
+    ]
+   },
+   {
+    "t": "Presentation Resources",
+    "i": "layers",
+    "tools": [
+     "Canva",
+     "Google Slides",
+     "PowerPoint",
+     "Genially",
+     "Prezi",
+     "Gamma"
+    ]
+   },
+   {
+    "t": "Online Teaching",
+    "i": "globe",
+    "tools": [
+     "Zoom",
+     "Microsoft Teams",
+     "Google Meet",
+     "Loom",
+     "OBS Studio",
+     "Miro"
+    ]
+   }
+  ],
+  "freelance": [
+   {
+    "n": "Fiverr",
+    "u": "https://www.fiverr.com/website1_1",
+    "d": "Gig marketplace for services",
+    "badge": "EARN"
+   },
+   {
+    "n": "Upwork",
+    "u": "https://www.upwork.com",
+    "d": "Contracts & long-term clients",
+    "badge": "EARN"
+   },
+   {
+    "n": "Freelancer",
+    "u": "https://www.freelancer.com",
+    "d": "Bidding marketplace",
+    "badge": "EARN"
+   },
+   {
+    "n": "PeoplePerHour",
+    "u": "https://www.peopleperhour.com",
+    "d": "Hourly projects, UK market",
+    "badge": "EARN"
+   },
+   {
+    "n": "Guru",
+    "u": "https://www.guru.com",
+    "d": "Professional services network",
+    "badge": "EARN"
+   },
+   {
+    "n": "LinkedIn",
+    "u": "https://www.linkedin.com/in/monjurul-islam-p-417782147",
+    "d": "Network, jobs & inbound leads",
+    "badge": "EARN"
+   }
+  ]
+ },
+ "vault": {
+  "knotes": [
+   {
+    "id": "kn1",
+    "t": "SEO audit — client-ready workflow",
+    "type": "SEO",
+    "tags": "audit, checklist",
+    "body": "1. Technical crawl (GSC + Screaming Frog): indexation, CWV, schema.\n2. Keyword map: money pages vs blog.\n3. Competitor gap: top 3 rivals, their top pages.\n4. Quick wins first: title/meta rewrites, internal links.\n5. Report as a 1-page PDF: findings → actions → 30-day plan.",
+    "pin": true,
+    "ts": 1797192842862
+   },
+   {
+    "id": "kn2",
+    "t": "YouTube hooks that stop the scroll",
+    "type": "YouTube",
+    "tags": "hooks, shorts",
+    "body": "Open loop in line 1 (\"This mistake costs creators $1,000/month\").\nVisual proof within 2 seconds.\nPattern interrupt every 15s: zoom, cut, caption flip.\nEnd with a question, not a goodbye.",
+    "pin": false,
+    "ts": 1797106442862
+   },
+   {
+    "id": "kn3",
+    "t": "Client onboarding checklist",
+    "type": "Marketing",
+    "tags": "client, process",
+    "body": "Signed proposal → invoice (50% advance) → shared Drive folder → kickoff call notes → 7-day milestone plan → weekly Friday update template.",
+    "pin": false,
+    "ts": 1797020042862
+   }
+  ],
+  "certs": [
+   {
+    "id": "ct1",
+    "course": "Digital Marketing Professional",
+    "org": "Google",
+    "date": "2025-06-15",
+    "url": "https://learndigital.withgoogle.com",
+    "pct": 100
+   },
+   {
+    "id": "ct2",
+    "course": "SEO Specialization",
+    "org": "Coursera · UC Davis",
+    "date": "2025-09-02",
+    "url": "https://coursera.org",
+    "pct": 100
+   },
+   {
+    "id": "ct3",
+    "course": "Google Ads Search Certification",
+    "org": "Google Skillshop",
+    "date": "2026-01-20",
+    "url": "https://skillshop.withgoogle.com",
+    "pct": 85
+   }
+  ]
+ },
+ "workspace": {
+  "collections": [
+   {
+    "id": "portfolio",
+    "e": "🖼️",
+    "t": "Portfolio",
+    "d": "Case studies, screenshots, results",
+    "d_bn": "কেস স্টাডি, স্ক্রিনশট, ফলাফল"
+   },
+   {
+    "id": "websites",
+    "e": "🌐",
+    "t": "Websites",
+    "d": "Live sites & client builds",
+    "d_bn": "লাইভ সাইট ও ক্লায়েন্ট বিল্ড"
+   },
+   {
+    "id": "projects",
+    "e": "📁",
+    "t": "Project Library",
+    "d": "Every project, one archive",
+    "d_bn": "সব প্রজেক্ট, এক আর্কাইভ"
+   },
+   {
+    "id": "source",
+    "e": "💻",
+    "t": "Source Code",
+    "d": "Repos, snippets, components",
+    "d_bn": "রিপো, স্নিপেট, কম্পোনেন্ট"
+   },
+   {
+    "id": "design-assets",
+    "e": "🎨",
+    "t": "Design Assets",
+    "d": "Logos, brand kits, mockups",
+    "d_bn": "লোগো, ব্র্যান্ড কিট, মকআপ"
+   },
+   {
+    "id": "yt-assets",
+    "e": "▶️",
+    "t": "YouTube Assets",
+    "d": "Thumbnails, scripts, intros",
+    "d_bn": "থাম্বনেল, স্ক্রিপ্ট, ইন্ট্রো"
+   },
+   {
+    "id": "certs",
+    "e": "📜",
+    "t": "Certificates",
+    "d": "Credentials & awards",
+    "d_bn": "সার্টিফিকেট ও পুরস্কার"
+   },
+   {
+    "id": "resume",
+    "e": "👤",
+    "t": "Resume",
+    "d": "CV versions & cover letters",
+    "d_bn": "সিভি ও কভার লেটার"
+   },
+   {
+    "id": "client-work",
+    "e": "💼",
+    "t": "Client Work",
+    "d": "Deliverables & contracts",
+    "d_bn": "ডেলিভারেবল ও চুক্তি"
+   },
+   {
+    "id": "notes",
+    "e": "📝",
+    "t": "Learning Notes",
+    "d": "Course notes & summaries",
+    "d_bn": "কোর্স নোট ও সারসংক্ষেপ"
+   },
+   {
+    "id": "prompts",
+    "e": "✨",
+    "t": "AI Prompts",
+    "d": "Prompt library by task",
+    "d_bn": "কাজ অনুযায়ী প্রম্পট লাইব্রেরি"
+   },
+   {
+    "id": "templates",
+    "e": "📋",
+    "t": "Templates",
+    "d": "Proposals, invoices, reports",
+    "d_bn": "প্রস্তাব, ইনভয়েস, রিপোর্ট"
+   }
+  ],
+  "items": {
+   "portfolio": [
+    "Delights Oasis — SEO strategy case study",
+    "3-site on-page audit case study",
+    "Client testimonial wall"
+   ],
+   "websites": [
+    "mipolash-prog.github.io/mystic-globe-hub",
+    "delightsoasis.sa (client)",
+    "10spotusa.com (client)"
+   ],
+   "projects": [
+    "Mystic Globe Docs Network",
+    "Polash AI OS",
+    "Teaching materials 2026"
+   ],
+   "source": [
+    "polash-ai-os/index.html",
+    "SEO audit template scripts",
+    "Invoice generator snippets"
+   ],
+   "design-assets": [
+    "MIP brand kit",
+    "Mystic Globe Docs logo family",
+    "Thumbnail template pack"
+   ],
+   "yt-assets": [
+    "Hook formulas library (30)",
+    "Thumbnail grid templates",
+    "Intro/outro motion packs"
+   ],
+   "certs": [
+    "Digital Marketing certificate",
+    "SEO specialization",
+    "Google Ads certification"
+   ],
+   "resume": [
+    "CV — Master version",
+    "CV — SEO specialist",
+    "Cover letter templates"
+   ],
+   "client-work": [
+    "Delights Oasis delivery folder",
+    "10spotusa audit sheet",
+    "Contracts & invoices archive"
+   ],
+   "notes": [
+    "JavaScript.info notes",
+    "SEO experiments log",
+    "Teaching reflections"
+   ],
+   "prompts": [
+    "SEO audit prompt chain",
+    "YouTube script prompt system",
+    "Proposal personalization prompts"
+   ],
+   "templates": [
+    "Proposal template v3",
+    "Invoice template",
+    "Monthly report template"
+   ]
+  },
+  "chains": [
+   {
+    "t": "SEO Audit Chain",
+    "t_bn": "এসইও অডিট চেইন",
+    "p": "You are a senior SEO auditor. Audit the page {url} for: 1) on-page elements 2) internal links 3) schema 4) Core Web Vitals. Output a change sheet with exact titles (<65 chars) and metas (<156 chars)."
+   },
+   {
+    "t": "YouTube Script Builder",
+    "t_bn": "ইউটিউব স্ক্রিপ্ট বিল্ডার",
+    "p": "Write a {duration} script for a {niche} documentary on {topic}. Structure: scroll-stopping hook (first 3 lines), 3-act story, open loop midway, soft CTA. Tone: calm, cinematic, factual."
+   },
+   {
+    "t": "Proposal Personalizer",
+    "t_bn": "প্রস্তাবনা পার্সোনালাইজার",
+    "p": "Based on this job post: {post}, write a 5-sentence proposal. 1) mirror their problem 2) one relevant result 3) clear plan 4) price range 5) one easy next step. No fluff."
+   },
+   {
+    "t": "Lesson Plan Generator",
+    "t_bn": "লেসন প্ল্যান জেনারেটর",
+    "p": "Create a 45-minute lesson plan for {grade} on {topic}: objectives, warm-up, 3 activities with timing, differentiation, exit-ticket quiz with answers."
+   }
+  ],
+  "termSeed": [
+   {
+    "m": "boot: polash-ai-os v3 · all systems nominal",
+    "l": "ok"
+   },
+   {
+    "m": "vault: localStorage bridge connected (paos:*)",
+    "l": "cyan"
+   },
+   {
+    "m": "tools: directory indexed · prompts: 24 · designs: 12",
+    "l": "info"
+   },
+   {
+    "m": "youtube: 13 channels synced · 9.6M+ views",
+    "l": "info"
+   },
+   {
+    "m": "free-ai: live feed ready (free-ai.json)",
+    "l": "cyan"
+   },
+   {
+    "m": "automation: webhook idle · backend localhost:8787",
+    "l": "warn"
+   },
+   {
+    "m": "agent: type 'help' for commands",
+    "l": "dim"
+   }
+  ]
+ },
+ "yt": {
+  "logo": "data:image/webp;base64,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",
+  "stats": [
+   {
+    "b": "13",
+    "s": "Channels",
+    "s_bn": "চ্যানেল"
+   },
+   {
+    "b": "84K+",
+    "s": "Total subscribers",
+    "s_bn": "মোট সাবস্ক্রাইবার"
+   },
+   {
+    "b": "2.2K+",
+    "s": "Videos published",
+    "s_bn": "ভিডিও প্রকাশিত"
+   },
+   {
+    "b": "9.6M+",
+    "s": "Total views",
+    "s_bn": "মোট ভিউ"
+   }
+  ],
+  "freq": {
+   "usa-new": "3×/week",
+   "usa-legacy": "1×/week",
+   "uk": "2×/week",
+   "bd": "3×/week",
+   "jp": "3×/week",
+   "de": "2×/week"
+  },
+  "status": {
+   "planned": {
+    "en": "Research",
+    "bn": "গবেষণা",
+    "c": "m"
+   },
+   "scripted": {
+    "en": "Scripted",
+    "bn": "স্ক্রিপ্ট",
+    "c": "c"
+   },
+   "thumb": {
+    "en": "Thumbnail",
+    "bn": "থাম্বনেল",
+    "c": "w"
+   },
+   "published": {
+    "en": "Published",
+    "bn": "প্রকাশিত",
+    "c": "g"
+   }
+  },
+  "flow": [
+   {
+    "t": "Research",
+    "t_bn": "গবেষণা",
+    "d": "Trends, keywords, competitor gaps",
+    "d_bn": "ট্রেন্ড, কীওয়ার্ড, প্রতিযোগী ঘাটতি"
+   },
+   {
+    "t": "Script",
+    "t_bn": "স্ক্রিপ্ট",
+    "d": "Hook, story, CTA structure",
+    "d_bn": "হুক, গল্প, সিটিএ কাঠামো"
+   },
+   {
+    "t": "Voice",
+    "t_bn": "ভয়েস",
+    "d": "Narration or ambient audio",
+    "d_bn": "কণ্ঠ বা পরিবেশ অডিও"
+   },
+   {
+    "t": "Generate",
+    "t_bn": "জেনারেট",
+    "d": "AI visuals & b-roll",
+    "d_bn": "এআই ভিজ্যুয়াল ও বি-রোল"
+   },
+   {
+    "t": "Edit",
+    "t_bn": "এডিট",
+    "d": "Cut, pace, subtitles",
+    "d_bn": "কাট, পেস, সাবটাইটেল"
+   },
+   {
+    "t": "Thumbnail",
+    "t_bn": "থাম্বনেল",
+    "d": "CTR-focused design",
+    "d_bn": "সিটিআর-কেন্দ্রিক ডিজাইন"
+   },
+   {
+    "t": "Publish",
+    "t_bn": "প্রকাশ",
+    "d": "Schedule per market timezone",
+    "d_bn": "মার্কেট টাইমজোন অনুযায়ী শিডিউল"
+   },
+   {
+    "t": "Analyze",
+    "t_bn": "বিশ্লেষণ",
+    "d": "Iterate what works",
+    "d_bn": "যা কাজ করে তা উন্নত করুন"
+   }
+  ],
+  "toolkit": [
+   {
+    "t": "Research Tools",
+    "t_bn": "গবেষণা টুল",
+    "n": [
+     "Google Trends",
+     "vidIQ",
+     "TubeBuddy",
+     "Perplexity",
+     "AnswerThePublic",
+     "Social Blade"
+    ]
+   },
+   {
+    "t": "Script Tools",
+    "t_bn": "স্ক্রিপ্ট টুল",
+    "n": [
+     "ChatGPT",
+     "Claude",
+     "Gemini",
+     "Notion AI",
+     "Google Docs"
+    ]
+   },
+   {
+    "t": "Thumbnail Tools",
+    "t_bn": "থাম্বনেল টুল",
+    "n": [
+     "Canva",
+     "Figma",
+     "Photopea",
+     "Adobe Express",
+     "Ideogram"
+    ]
+   },
+   {
+    "t": "Video Generation",
+    "t_bn": "ভিডিও জেনারেশন",
+    "n": [
+     "Sora",
+     "Veo",
+     "Runway",
+     "Pika",
+     "CapCut",
+     "InVideo",
+     "HeyGen",
+     "Luma"
+    ]
+   },
+   {
+    "t": "Audio & Music",
+    "t_bn": "অডিও ও মিউজিক",
+    "n": [
+     "ElevenLabs",
+     "Suno",
+     "Udio",
+     "Epidemic Sound",
+     "YouTube Audio Library",
+     "Adobe Podcast"
+    ]
+   },
+   {
+    "t": "Publishing Workflow",
+    "t_bn": "পাবলিশিং ওয়ার্কফ্লো",
+    "n": [
+     "YouTube Studio",
+     "Metricool",
+     "Buffer",
+     "PublishTime",
+     "Vidnoz"
+    ]
+   }
+  ]
+ },
+ "aifree": {
+  "data": {
+   "updated": "2026-11-21",
+   "note": "Free tiers change often — visit the official site for the latest limits.",
+   "tools": [
+    {
+     "n": "ChatGPT",
+     "cat": "general",
+     "free": "Free chat, images & voice (capped)",
+     "best": "সব কাজের অলরাউন্ডার",
+     "url": "https://chatgpt.com",
+     "d": "2026-এর আগস্ট থেকে টেক্সট চ্যাটে ক্যাপ নেই; ছবি+ভয়েস (সীমিত)"
+    },
+    {
+     "n": "Claude",
+     "cat": "general",
+     "free": "Free messages (rolling limit)",
+     "best": "লেখা, বড় ডকুমেন্ট, বিশ্লেষণ",
+     "url": "https://claude.ai",
+     "d": "পরিষ্কার লেখা, বড় ডকুমেন্ট; ~15–40 মেসেজ/উইন্ডো ক্যাপ"
+    },
+    {
+     "n": "Google Gemini",
+     "cat": "general",
+     "free": "Flash model — very generous",
+     "best": "দৈনিক ব্যবহার, Gmail/Docs",
+     "url": "https://gemini.google.com",
+     "d": "Flash মডেল প্রায় আনলিমিটেড"
+    },
+    {
+     "n": "DeepSeek",
+     "cat": "general",
+     "free": "Free, no hard cap",
+     "best": "কোড, গণিত, যুক্তি",
+     "url": "https://chat.deepseek.com",
+     "d": "অ্যাকাউন্ট ছাড়াই, হার্ড ক্যাপ নেই"
+    },
+    {
+     "n": "Microsoft Copilot",
+     "cat": "general",
+     "free": "Free with Microsoft account",
+     "best": "Windows/Edge, ওয়েব সার্চ",
+     "url": "https://copilot.microsoft.com"
+    },
+    {
+     "n": "Meta AI",
+     "cat": "general",
+     "free": "Free in WhatsApp/Instagram/Facebook",
+     "best": "ক্যাজুয়াল চ্যাট, ছবি",
+     "url": "https://www.meta.ai"
+    },
+    {
+     "n": "Grok",
+     "cat": "general",
+     "free": "Limited free messages",
+     "best": "রিয়েল-টাইম X (Twitter) তথ্য",
+     "url": "https://grok.com"
+    },
+    {
+     "n": "Perplexity",
+     "cat": "research",
+     "free": "Free searches, limited Pro/day",
+     "best": "সোর্সসহ রিসার্চ ও ফ্যাক্ট-চেক",
+     "url": "https://www.perplexity.ai",
+     "d": "সোর্স-সহ রিসার্চ"
+    },
+    {
+     "n": "OpenCode",
+     "cat": "agent",
+     "free": "Open source + free Zen models",
+     "best": "টার্মিনাল কোডিং এজেন্ট (সেরা ফ্রি)",
+     "url": "https://opencode.ai",
+     "d": "ফ্রি Zen মডেলসহ ওপেন-সোর্স — বর্তমানে সেরা ফ্রি অলরাউন্ড এজেন্ট"
+    },
+    {
+     "n": "Google Antigravity",
+     "cat": "agent",
+     "free": "Free Individual plan (weekly limits)",
+     "best": "Google-র এজেন্ট IDE",
+     "url": "https://antigravity.google",
+     "d": "ফ্রি Individual প্ল্যান (সাপ্তাহিক লিমিট) — Gemini CLI-র ফ্রি টিয়ার 2026-এর জুনে বন্ধ, এটাই Google-র পথ"
+    },
+    {
+     "n": "Kilo Code",
+     "cat": "agent",
+     "free": "Free models, no card needed",
+     "best": "VS Code কোডিং এজেন্ট",
+     "url": "https://kilocode.ai",
+     "d": "কার্ড ছাড়াই ফ্রি মডেল — VS Code-এ শুরু করা সহজ"
+    },
+    {
+     "n": "Cline",
+     "cat": "agent",
+     "free": "Open source (own API key)",
+     "best": "VS Code অটোনোমাস এজেন্ট",
+     "url": "https://Cline.bot",
+     "d": "ওপেন-সোর্স, নিজের API key লাগে — সবচেয়ে পরীক্ষিত ইন-এডিটর এজেন্ট"
+    },
+    {
+     "n": "Aider",
+     "cat": "agent",
+     "free": "Open source (own API key/local)",
+     "best": "CLI কোডিং, Git-বান্ধব",
+     "url": "https://aider.chat"
+    },
+    {
+     "n": "Continue",
+     "cat": "agent",
+     "free": "Open source",
+     "best": "VS Code/JetBrains, লোকাল মডেল",
+     "url": "https://www.continue.dev"
+    },
+    {
+     "n": "Cursor",
+     "cat": "agent",
+     "free": "Hobby plan (limited agent)",
+     "best": "AI-নেটিভ কোড এডিটর",
+     "url": "https://cursor.com",
+     "d": "Hobby প্ল্যানে সীমিত ফ্রি Agent request — AI-এডিটর অভিজ্ঞতা"
+    },
+    {
+     "n": "GitHub Copilot",
+     "cat": "agent",
+     "free": "2,000 completions + 50 chat/mo",
+     "best": "GitHub ইকোসিস্টেম",
+     "url": "https://github.com/features/copilot",
+     "d": "মাসে 2,000 completion + 50 chat — GitHub ব্যবহারকারীদের জন্য"
+    },
+    {
+     "n": "Muse",
+     "cat": "agent",
+     "free": "Included in ChatGPT plans (limited)",
+     "best": "OpenAI-র কোডিং এজেন্ট",
+     "url": "https://github.com/openai/codex"
+    },
+    {
+     "n": "AIxploria",
+     "cat": "research",
+     "free": "Free AI tools directory (categories)",
+     "best": "নতুন AI টুল খোঁজা ও ক্যাটাগরি-ভিত্তিক তুলনা",
+     "url": "https://www.aixploria.com/en/categories-ai/",
+     "d": "হাজারো AI টুলের ক্যাটাগরি-ভিত্তিক ডিরেক্টরি — নতুন টুল খুঁজতে সেরা"
+    },
+    {
+     "n": "Futurepedia",
+     "cat": "research",
+     "free": "Free AI tools directory + newsletter",
+     "best": "নতুন AI টুল ও আপডেটের খোঁজ",
+     "url": "https://www.futurepedia.io",
+     "d": "জনপ্রিয় AI টুল ডিরেক্টরি — নতুন টুলের খোঁজে"
+    },
+    {
+     "n": "There's An AI For That",
+     "cat": "research",
+     "free": "Free directory — an AI for every task",
+     "best": "কাজ ধরে AI টুল খোঁজা",
+     "url": "https://theresanaiforthat.com",
+     "d": "যেকোনো কাজের জন্য AI আছে কিনা — কাজ লিখলেই সাজেশন"
+    }
+   ]
+  },
+  "rec": [
+   {
+    "e": "📱",
+    "t": "ফোন থেকে পুরো প্রজেক্ট",
+    "d": "বাংলা গাইডে সাইট+অ্যাপ বানানো, GitHub push — Arena Agent Mode এখানেই এগিয়ে (ফাইল বানানো, কোড চালানো, APK বিল্ডের মতো আসল কাজ করে দেয়)।"
+   },
+   {
+    "e": "💻",
+    "t": "ল্যাপটপে বসে কোডিং",
+    "d": "OpenCode বা Google Antigravity ফ্রি-তে বসিয়ে নিন — নিজের এডিটরে পুরোদমে কোডিং এজেন্ট।"
+   },
+   {
+    "e": "✍️",
+    "t": "লেখা ও রিসার্চ",
+    "d": "Claude Free (লেখা) + Perplexity (সোর্সসহ রিসার্চ) পাশাপাশি রাখুন।"
+   },
+   {
+    "e": "🔎",
+    "t": "নতুন AI টুল খুঁজতে",
+    "d": "AIxploria — ক্যাটাগরি ধরে হাজারো AI টুল খুঁজুন ও তুলনা করুন: aixploria.com/en/categories-ai"
+   }
+  ],
+  "studio": [
+   {
+    "t": "VS Code Web",
+    "d": "এক ক্লিকে GitHub.dev এডিটর — এই ওয়েবসাইটের কোডসহ খুলে যাবে, এডিট করে সরাসরি GitHub-এ কমিট।",
+    "btn": "এডিটর খুলুন ↗",
+    "url": "https://github.dev/MIPolash-Prog/polash-ai-os-v3"
+   },
+   {
+    "t": "Google Antigravity",
+    "d": "Google-এর ফ্রি এজেন্ট IDE — VS Code এক্সটেনশন হিসেবে ইনস্টল করে ফ্রি মডেলে এজেন্ট চালান।",
+    "btn": "এক্সটেনশন নিন ↗",
+    "url": "https://marketplace.visualstudio.com/search?term=antigravity&target=VSCode&sortBy=Relevance"
+   },
+   {
+    "t": "Cline (VS Code)",
+    "d": "সত্যিকারের VS Code extension এজেন্ট — Marketplace থেকে এক ক্লিকে ইনস্টল।",
+    "btn": "এক্সটেনশন নিন ↗",
+    "url": "https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev"
+   },
+   {
+    "t": "Kilo Code (VS Code)",
+    "d": "ফ্রি মডেলসহ VS Code extension — কার্ড ছাড়াই শুরু করা যায়।",
+    "btn": "এক্সটেনশন নিন ↗",
+    "url": "https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code"
+   },
+   {
+    "t": "GitHub Repo",
+    "d": "এই ওয়েবসাইটের সব কোড GitHub-এ — রিপো খুলে সরাসরি দেখুন ও কন্ট্রিবিউট করুন।",
+    "btn": "রিপো খুলুন ↗",
+    "url": "https://github.com/MIPolash-Prog/polash-ai-os-v3"
+   }
+  ],
+  "tables": {
+   "gen": [
+    "Google Gemini",
+    "ChatGPT",
+    "Claude",
+    "DeepSeek",
+    "Perplexity"
+   ],
+   "agent": [
+    "OpenCode",
+    "Google Antigravity",
+    "Kilo Code",
+    "Cline",
+    "GitHub Copilot",
+    "Cursor"
+   ]
+  },
+  "catNames": {
+   "general": "জেনারেল",
+   "research": "রিসার্চ",
+   "agent": "কোডিং এজেন্ট"
+  },
+  "catNamesEn": {
+   "general": "General",
+   "research": "Research",
+   "agent": "Coding agent"
+  }
+ },
+ "automation": {
+  "stages": [
+   "Crawl target",
+   "Scrape competitors",
+   "Content gap analysis",
+   "Keyword clusters",
+   "Content plan"
+  ],
+  "stages_bn": [
+   "টার্গেট ক্রল",
+   "প্রতিযোগী স্ক্র্যাপ",
+   "কনটেন্ট ঘাটতি",
+   "কীওয়ার্ড ক্লাস্টার",
+   "কনটেন্ট প্ল্যান"
+  ],
+  "videoSteps": [
+   "Script",
+   "Voice",
+   "Scenes",
+   "Render",
+   "Publish"
+  ],
+  "integration": [
+   {
+    "f": "server/server.js",
+    "p": "Express API — /api/codegen (OpenAI/Claude) · /api/seo-audit · /api/video-job · /webhooks/n8n"
+   },
+   {
+    "f": "server/.env.example",
+    "p": "OPENAI_API_KEY · CLAUDE_API_KEY · HEYGEN_API_KEY · INVIDEO_API_KEY"
+   },
+   {
+    "f": "agent/.aider.conf.yml",
+    "p": "Aider autonomous coding agent configuration"
+   },
+   {
+    "f": "agent/AGENTS.md",
+    "p": "Agent pipeline instructions (Aider / Aether)"
+   },
+   {
+    "f": "agent/scripts/run-agent-pipeline.sh",
+    "p": "Local automated agent pipeline runner"
+   }
+  ]
+ }
+}

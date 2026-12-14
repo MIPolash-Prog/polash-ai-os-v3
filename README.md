@@ -63,3 +63,21 @@
   চালালে `index.html` + `designs/*` সব আবার তৈরি হবে
 
 > নোট: ফন্ট Google Fonts থেকে আসে। ইন-অ্যাপ প্রিভিউতে ইন্টারনেট বন্ধ থাকায় ফন্ট আসে না (সিস্টেম ফন্টে দেখায়); ব্রাউজার/GitHub Pages-এ পুরো রূপ দেখা যাবে।
+
+---
+
+## ৩. নতুন OS সেকশন (পুরনো সাইট থেকে পোর্ট — v3.1)
+
+| সেকশন | কী আছে |
+|---|---|
+| **Knowledge Vault** (`#vault`) | নোট / প্রম্পট / সার্টিফিকেট ট্যাব — যোগ, পিন, কপি, মুছুন; `paos:*` localStorage-এ সেভ |
+| **Playbook Workspace** (`#workspace`) | লাইভ এজেন্ট টার্মিনাল (help/status/open commands) + ১২টি কালেকশন + ৪টি প্রম্পট চেইন |
+| **YouTube Ecosystem** (`#youtube`) | Mystic Globe Docs ব্র্যান্ড, ১৩ চ্যানেল কার্ড, কনটেন্ট ক্যালেন্ডার, ৮-ধাপ ওয়ার্কফ্লো, টুলকিট |
+| **Free AI Hub** (`#aifree`) | সৎ রিপোর্ট + ২০টি ফ্রি টুলের লাইভ ডিরেক্টরি (`free-ai.json` ফেচ), কোডিং স্টুডিও কার্ড |
+| **AI Automation Hub** (`#automation`) | SEO audit pipeline (সিমুলেটেড), code-gen endpoint, video job, lead pipeline JSON, n8n webhook |
+| **Smart Studio** (`#studio`) | কানবান বোর্ড (`paos_kanban_v1`), পোমোডোরো টাইমার, ইনস্টান্ট প্রাইস কোট + WhatsApp |
+| **Settings** (`#settings`) | থিম/ভাষা/মোশন, স্টোরেজ বার, ব্যাকআপ এক্সপোর্ট-ইমপোর্ট, ইরেজ, PWA ইনস্টল, লিংক |
+
+সাপোর্ট ফাইল: `robots.txt` · `sitemap.xml` · `404.html` · `privacy-policy.html` · `manifest.webmanifest` · `sw.js` (PWA, ক্যাশ `polash-ai-os-v3-1`) · `icons/` · `free-ai.json` · `chrome-extension/` · `downloads/`
+
+সব সেকশন **১২টি ডিজাইনেই** কাজ করে — কমান্ড প্যালেটে (Ctrl+K) ও ফুটার ইনডেক্সে সব লিংক পাওয়া যায়।

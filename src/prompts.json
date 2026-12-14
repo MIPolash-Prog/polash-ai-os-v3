@@ -1,0 +1,146 @@
+[
+ {
+  "id": "pr1",
+  "cat": "SEO",
+  "title": "Full site audit prompt",
+  "body": "You are a senior technical SEO auditor. Audit the website {site} for a {niche} business. Output: (1) top 10 technical issues ranked by impact, (2) on-page fixes for the top 5 pages, (3) a 30-day content plan around {keywords}, (4) 5 white-hat link ideas. Be specific — no generic advice."
+ },
+ {
+  "id": "pr2",
+  "cat": "SEO",
+  "title": "Keyword cluster builder",
+  "body": "Act as an SEO strategist. Cluster these keywords into topic groups: {keywords}. For each cluster give: pillar page idea, 5 supporting articles, search intent, and a suggested internal link structure. Output as a table."
+ },
+ {
+  "id": "pr3",
+  "cat": "SEO",
+  "title": "Title & meta rewriter",
+  "body": "Rewrite the title and meta description for {url} targeting \"{keyword}\". Constraints: title ≤ 60 chars with the keyword near the front, meta ≤ 155 chars with a clear benefit + CTA. Give 3 variants: safe, bold, and question-style."
+ },
+ {
+  "id": "pr4",
+  "cat": "Marketing",
+  "title": "Client proposal opener",
+  "body": "Write a freelance proposal opener for {project} on {platform}. First 2 lines must show I read their brief and name their #1 pain point. Then: 1 relevant result, 1-line approach, and a question that moves the conversation to a call. Max 120 words. Confident, zero fluff."
+ },
+ {
+  "id": "pr5",
+  "cat": "Marketing",
+  "title": "Offer & pricing psychology",
+  "body": "You are a pricing consultant. I sell {service} to {audience}. Design 3 tiers (entry / core / premium) with anchor pricing, what each includes, and the one-sentence \"best for\" line. Explain the psychology of the middle tier in 2 lines."
+ },
+ {
+  "id": "pr6",
+  "cat": "Marketing",
+  "title": "Follow-up email that converts",
+  "body": "Write a 3-touch follow-up sequence (Day 1 / Day 4 / Day 10) for a lead who saw my proposal for {service} but has not replied. Each email ≤ 90 words. Touch 2 adds a small case-study proof point; touch 3 is a graceful \"close the file?\" nudge."
+ },
+ {
+  "id": "pr7",
+  "cat": "Coding",
+  "title": "Bug fix protocol",
+  "body": "You are a pair programmer. Given this error and code: {paste}. Steps: (1) explain the root cause in 2 sentences, (2) the minimal fix, (3) an edge-case test I should add, (4) how to prevent this class of bug. Prefer standard library solutions."
+ },
+ {
+  "id": "pr8",
+  "cat": "Coding",
+  "title": "Code review checklist",
+  "body": "Review this code like a staff engineer: {paste}. Score 1-10 on readability, correctness, and performance. List top 3 issues with concrete rewrites. Then name one thing done well. Be direct but kind."
+ },
+ {
+  "id": "pr9",
+  "cat": "Coding",
+  "title": "API integration planner",
+  "body": "Plan an integration with {api} for a feature that does {feature}. Output: auth flow, the 3 endpoints I need, request/response shapes, error cases + retry strategy, and a 5-step build order. No code yet — architecture only."
+ },
+ {
+  "id": "pr10",
+  "cat": "Teaching",
+  "title": "45-minute lesson plan",
+  "body": "Create a 45-minute lesson plan for {topic} at {level}. Structure: 5-min hook, 15-min concept (with 2 analogies), 15-min guided practice, 8-min independent task, 2-min exit ticket. Include 3 common student mistakes and how to pre-empt them."
+ },
+ {
+  "id": "pr11",
+  "cat": "Teaching",
+  "title": "Quiz generator",
+  "body": "Generate a {count}-question quiz on {topic} for {level}: 60% multiple choice, 20% short answer, 20% applied problem. Provide an answer key with 1-line explanations. Difficulty: 2 easy, 2 medium, 1 hard."
+ },
+ {
+  "id": "pr12",
+  "cat": "Teaching",
+  "title": "Explain it 3 ways",
+  "body": "Explain {concept} three ways: (1) to a 12-year-old with a sports analogy, (2) to a college student with the formal definition, (3) to a professional with a real-world trade-off. Each version ≤ 120 words."
+ },
+ {
+  "id": "pr13",
+  "cat": "YouTube",
+  "title": "Script with scroll-stopping hook",
+  "body": "Write a {duration} YouTube script for \"{title}\" in the {niche} niche. First 3 lines = hook (curiosity + stakes). Then 3-act story with an open loop at the midpoint, on-screen text cues in brackets, and a soft CTA. Tone: {tone}."
+ },
+ {
+  "id": "pr14",
+  "cat": "YouTube",
+  "title": "Title & thumbnail duo",
+  "body": "For a video about {topic} in {niche}: give 10 titles (mix of curiosity, listicle, and negative-framing) ≤ 55 chars each. Then describe 3 thumbnail concepts: focal point, text overlay (≤ 4 words), colors, and facial expression if a face is used."
+ },
+ {
+  "id": "pr15",
+  "cat": "YouTube",
+  "title": "Shorts repurposing engine",
+  "body": "Turn this long-form content into a 45-second Short: {paste}. Structure: 1s visual hook, 3 beats of value, loopable ending. Write the script, caption, 5 hashtags, and the exact frame where the pattern interrupt happens."
+ },
+ {
+  "id": "pr16",
+  "cat": "Research",
+  "title": "Competitor teardown",
+  "body": "Analyze competitor {competitor} for my {business}. Output: positioning statement, top 3 traffic plays, offer/pricing observations, what they under-serve, and 2 angles I can own this month. Sources-first: note what you assumed."
+ },
+ {
+  "id": "pr17",
+  "cat": "Research",
+  "title": "Market summary brief",
+  "body": "Write a 1-page market brief on {market}: size signals, top 5 players, buyer pains (as quotes), pricing norms, and 3 underserved niches. Format as an executive brief a client can read in 3 minutes."
+ },
+ {
+  "id": "pr18",
+  "cat": "Research",
+  "title": "Assumptions-first answer",
+  "body": "Answer this like a consultant: {question}. Before answering, list ≤ 3 assumptions. Then: the direct answer, the strongest counter-argument, and what data would change your mind."
+ },
+ {
+  "id": "pr19",
+  "cat": "Writing",
+  "title": "Landing page copy",
+  "body": "Write landing page copy for {product} aimed at {audience}. Sections: hero (headline + subhead + CTA), 3 benefit blocks (with proof placeholder), objection handler, social proof template, final CTA. Voice: confident consultant, no hype words."
+ },
+ {
+  "id": "pr20",
+  "cat": "Writing",
+  "title": "LinkedIn post system",
+  "body": "Write 3 LinkedIn posts on {topic} in my voice (direct, practical, first-person). Post 1: contrarian take. Post 2: mini case study with numbers. Post 3: actionable framework (5 lines). Each with a hook line and a question CTA. ≤ 220 words each."
+ },
+ {
+  "id": "pr21",
+  "cat": "Writing",
+  "title": "Rewrite for clarity",
+  "body": "Rewrite this text to be clearer and stronger: {paste}. Rules: ≤ 15 words per sentence, active voice, cut filler by 30%, keep my meaning exactly. Then show a 3-bullet diff of what you changed and why."
+ },
+ {
+  "id": "pr22",
+  "cat": "Writing",
+  "title": "Email that gets replies",
+  "body": "Write a cold email to {recipient} about {offer}. ≤ 130 words. Subject line options ×3 (curiosity / benefit / name-drop). Body: 1-line relevance, 1 proof point, 1 easy question. No \"I hope this finds you well\"."
+ },
+ {
+  "id": "pr23",
+  "cat": "YouTube",
+  "title": "Content calendar month",
+  "body": "Build a 30-day content calendar for {channel} in {niche}. Mix: 60% shorts, 25% long-form, 15% community posts. For each item give: title/hook, format, publish day, and one growth tactic. Output as a weekly table."
+ },
+ {
+  "id": "pr24",
+  "cat": "Marketing",
+  "title": "Fiverr gig that ranks",
+  "body": "Optimize my Fiverr gig for {service}. Give: 3 title options (keyword-front, ≤ 80 chars), search tags ×5, description (FAQ-style, 3 packages with prices), and 3 gig-image text concepts. Mirror top-seller patterns but do not copy."
+ }
+]

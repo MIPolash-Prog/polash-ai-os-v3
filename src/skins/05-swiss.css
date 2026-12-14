@@ -1,0 +1,162 @@
+/* ===================================================================
+   05 — Swiss Grid
+   International-typographic style: one accent, strict grid, visible rules,
+   numbers that behave like a poster.
+   =================================================================== */
+
+:root {
+  --bg: #f7f7f5;
+  --bg-2: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #ffffff;
+  --surface-3: #f1f1ee;
+  --border: #d8d8d2;
+  --border-strong: #141414;
+  --text: #111111;
+  --text-2: #4a4a45;
+  --text-3: #82827a;
+  --gold: #d81e06;
+  --cyan: #d81e06;
+  --red: #d81e06;
+  --shadow: none;
+  --shadow-sm: none;
+  --r: 0px;
+  --r-sm: 0px;
+  --r-xs: 0px;
+}
+[data-theme="dark"] {
+  --bg: #111111;
+  --bg-2: #161616;
+  --surface: #161616;
+  --surface-2: #1a1a1a;
+  --surface-3: #202020;
+  --border: #2e2e2e;
+  --border-strong: #f2f2ee;
+  --text: #f4f4f0;
+  --text-2: #b9b9b2;
+  --text-3: #7d7d76;
+  --gold: #ff4a30;
+  --cyan: #ff4a30;
+  --red: #ff4a30;
+}
+
+body { background: var(--bg); }
+.bg, .progress, .toast { display: none; }
+* { border-radius: 0 !important; }
+.card, .assistant, .contact { backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; }
+
+/* type: tight grotesk, uppercase micro labels */
+.hero h1, .section-head h2, .contact-copy h2, .brand-text strong, .tool h3, .service h3 {
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 700; letter-spacing: -.04em;
+}
+.hero h1 { font-size: clamp(44px, 7.6vw, 100px); line-height: .92; text-transform: uppercase; letter-spacing: -.045em; }
+.hero h1 .grad-text { background: none; color: var(--red); -webkit-text-fill-color: currentColor; }
+.lead { font-size: 17px; color: var(--text-2); max-width: 46ch; line-height: 1.5; }
+.section-head { border-bottom: 2px solid var(--border-strong); padding-bottom: 14px; margin-bottom: 26px; }
+.section-head h2 { font-size: clamp(24px, 3vw, 34px); text-transform: uppercase; letter-spacing: -.02em; }
+.section-head h2::before {
+  content: attr(data-num) " — "; color: var(--red); font-weight: 700;
+}
+.section-head p { font-size: 14px; color: var(--text-2); max-width: 50ch; }
+.eyebrow {
+  border: 0; border-bottom: 2px solid var(--red); border-radius: 0; background: none; padding: 0 0 6px;
+  text-transform: uppercase; letter-spacing: .14em; font-size: 10.5px; font-weight: 700; color: var(--text);
+}
+.pulse, .dot-online { background: var(--red); }
+.pulse::after, .dot-online::after { border-color: var(--red); }
+
+/* hard grid surfaces */
+.card { background: var(--surface); border: 1px solid var(--border); }
+.topbar { background: var(--bg); backdrop-filter: none; border-bottom: 1px solid var(--border-strong); }
+.topbar.scrolled { box-shadow: none; border-bottom-color: var(--border-strong); }
+.logo { background: var(--red); color: #fff; font-weight: 800; }
+.brand-text strong { text-transform: uppercase; letter-spacing: -.02em; font-size: 15px; }
+.nav a { text-transform: uppercase; font-size: 11.5px; letter-spacing: .05em; font-weight: 700; padding: 8px 6px; }
+.nav a.active { color: var(--red); }
+.nav a.active::after { background: var(--red); height: 2px; bottom: 0; }
+.nav a:hover { background: none; color: var(--red); }
+
+.btn { border-radius: 0; height: 52px; text-transform: uppercase; font-size: 12.5px; letter-spacing: .1em; }
+.btn-primary { background: var(--red); color: #fff; box-shadow: none; }
+.btn-primary:hover { background: var(--text); color: var(--bg); transform: none; }
+.btn-ghost { border: 1px solid var(--border-strong); background: transparent; }
+.btn-ghost:hover { background: var(--text); color: var(--bg); border-color: var(--border-strong); }
+.btn-quiet { text-transform: uppercase; font-size: 11.5px; letter-spacing: .1em; text-decoration: underline; text-underline-offset: 4px; }
+.chip { border: 1px solid var(--border-strong); background: transparent; text-transform: uppercase; font-size: 11px; letter-spacing: .08em; }
+.chip.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+.chip:hover { background: var(--red); color: #fff; border-color: var(--red); transform: none; }
+.icon-btn, .pill-btn { border: 1px solid var(--border-strong); background: transparent; }
+.icon-btn:hover, .pill-btn:hover { background: var(--text); color: var(--bg); transform: none; }
+.ghost-mini { border: 0; }
+
+/* assistant as a framed panel */
+.assistant { border: 1px solid var(--border-strong); height: 570px; }
+.asst-glow { display: none; }
+.asst-head { border-bottom: 1px solid var(--border-strong); }
+.asst-head h2 { text-transform: uppercase; letter-spacing: .1em; font-size: 11.5px; }
+.avatar { background: var(--red); color: #fff; font-weight: 800; }
+.msg { border: 1px solid var(--border); border-radius: 0; }
+.msg.bot { background: var(--surface-3); }
+.msg.user { background: var(--text); color: var(--bg); }
+.send-btn { background: var(--red); color: #fff; }
+.asst-form { border-top: 1px solid var(--border-strong); }
+.asst-form input { border: 1px solid var(--border-strong); background: transparent; }
+
+/* the stat band: big numerals on rules */
+.stats { gap: 0; border-top: 2px solid var(--border-strong); border-bottom: 1px solid var(--border); margin-top: 38px; }
+.stat { border: 0; border-right: 1px solid var(--border); background: transparent; padding: 20px 14px; }
+.stat:last-child { border-right: 0; }
+.stat strong { font-size: 38px; font-weight: 700; letter-spacing: -.05em; }
+.stat span { font-size: 10px; text-transform: uppercase; letter-spacing: .14em; }
+.stat:hover { transform: none; border-color: var(--border); }
+
+/* lists of items: rules, arrow right */
+.actions { gap: 0; border-top: 1px solid var(--border); }
+.action { border: 0; border-bottom: 1px solid var(--border); background: transparent; padding: 18px 12px; gap: 16px; }
+.action::after { display: none; }
+.action:hover { background: var(--surface-3); transform: none; box-shadow: none; border-color: var(--border); }
+.action:hover .arrow { color: var(--red); transform: translateX(5px); }
+.action .ico { border: 0; background: none; font-size: 20px; width: 28px; height: 28px; }
+.action strong { text-transform: uppercase; font-size: 12.5px; letter-spacing: .08em; }
+.action small { font-size: 12.5px; }
+.arrow { color: var(--text-3); }
+
+.services, .apps, .tools-grid, .clocks { gap: 0; border-top: 1px solid var(--border); }
+.service, .app, .tool, .clock {
+  border: 0; border-bottom: 1px solid var(--border); border-right: 1px solid var(--border); background: transparent;
+  padding: 20px; box-shadow: none;
+}
+.service:hover, .app:hover, .tool:hover, .clock:hover { background: var(--surface-3); transform: none; border-color: var(--border); }
+.service .ico, .app .ico { border: 0; background: none; }
+.service h3, .tool h3 { font-size: 16px; text-transform: none; font-weight: 700; }
+.service .svc-line { display: none; }
+.tool .tag { border: 1px solid var(--border-strong); background: transparent; color: var(--text); }
+.tool .tag.free { background: transparent; border-color: var(--red); color: var(--red); }
+.tool-foot { border-top: 1px solid var(--border); padding-top: 10px; }
+.tool-foot a { color: var(--red); text-transform: uppercase; font-size: 11px; letter-spacing: .08em; }
+.tool-foot a:hover { text-decoration: none; background: var(--red); color: #fff; padding: 1px 4px; }
+.search-field { border: 0; border-bottom: 2px solid var(--border-strong); background: transparent; padding-left: 0; }
+.count-pill { border: 1px solid var(--border-strong); }
+.clock.home { background: var(--surface-3); border-color: var(--border); }
+.clock.home .clock-diff { color: var(--red); }
+.home-badge { background: var(--red); color: #fff; }
+
+/* contact: two columns, rules between */
+.contact { border: 1px solid var(--border-strong); background: transparent; gap: 0; padding: 0; }
+.contact-copy { padding: 36px; border-right: 1px solid var(--border); }
+.contact-copy h2 { text-transform: uppercase; font-size: clamp(22px, 2.6vw, 30px); letter-spacing: -.02em; }
+.brief { padding: 36px; }
+.brief label { text-transform: uppercase; font-size: 10px; letter-spacing: .12em; }
+.brief input, .brief select, .brief textarea { border: 0; border-bottom: 1px solid var(--border-strong); background: transparent; padding-left: 0; }
+.contact::before { display: none; }
+.reassure li::before { background: var(--red); color: #fff; }
+.palette-box { border: 1px solid var(--border-strong); }
+.palette-list li.sel { background: var(--text); color: var(--bg); }
+.footer { border-top: 1px solid var(--border-strong); }
+.preview { border: 1px solid var(--border); }
+@media (max-width: 1010px) {
+  .contact-copy { border-right: 0; border-bottom: 1px solid var(--border); padding: 26px; }
+  .brief { padding: 26px; }
+  .nav { background: var(--bg); border-bottom: 1px solid var(--border-strong); }
+}
