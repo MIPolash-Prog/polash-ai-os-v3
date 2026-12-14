@@ -1,42 +1,65 @@
-# 🌌 Polash AI OS v3.5 — The Ultimate Personal AI Operating System
+# Polash AI OS — 12টি সম্পূর্ণ ডিজাইন
 
-[![GitHub Pages](https://img.shields.io/badge/Live_Site-GitHub_Pages-22c55e?style=for-the-badge&logo=github)](https://mipolash-prog.github.io/polash-ai-os-v3/)
-[![Owner](https://img.shields.io/badge/Architect-Monjurul_Islam_Polash-f6c453?style=for-the-badge)](https://mipolash-prog.github.io/polash-ai-os-v3/#about)
-[![License](https://img.shields.io/badge/License-MIT-00e5ff?style=for-the-badge)](LICENSE)
+আপনার সাইটের **বারোটি আলাদা ডিজাইন** — একই কনটেন্ট (AI tools, services, assistant, world clock, contact), কিন্তু বারো রকম চেহারা। সব **একটি করেও আলাদা ফাইল**, CSS + JS ভেতরেই — হোস্ট করলে কিছু ভাঙবে না।
 
-> **Build • Learn • Earn • Grow**  
-> The next-generation Personal AI Operating System of **Monjurul Islam Polash** — Digital Marketer, SEO Specialist, Web Developer, and AI Systems Architect.
+## ১. গ্যালারি সাইট (এটাই শুরু করুন)
 
----
+**`index.html`** — এটাই পুরো সিস্টেম:
 
-## 🌟 Key Highlights
+- নিচে একটা **ডিজাইন ডক** — ১২টি ডিজাইনের নাম, এক ক্লিকে পুরো সাইট বদলে যায়
+- hero-তে ছোট রঙিন "See all 12 designs" পিল — ক্লিকে ডিজাইন গ্যালারিতে যায়
+- **"12 designs" সেকশন** — প্রতিটি ডিজাইনের লাইভ মিনি-প্রিভিউ কার্ড, ক্লিক করলেই সেটি চালু
+- "Shuffle ⇄" — এক ক্লিকে পরের ডিজাইন
+- পছন্দের ডিজাইন ব্রাউজারে **সেভ** থাকে (আবার খুললে সেটাই আসে)
 
-- **Cosmic VisionOS Interface:** Interactive generative starfield canvas, backdrop glassmorphism, and responsive layout.
-- **POLASH GPT Copilot (Ctrl+J):** Instant specialist AI generators for Upwork/Fiverr pitches, executive CVs, cold outreach emails, landing page strategies, and SEO audit checklists.
-- **Interactive OS Dashboard:** Full Kanban sprint task board with local-storage persistence, real-time project quote and timeline estimator, and a focus Pomodoro timer.
-- **500+ Curated AI Tools Hub:** Searchable, categorized catalog with bookmarking and direct launch badges.
-- **13-Channel YouTube Ecosystem:** Multi-channel creator network covering technical SEO, AI tutorials, smartphone tips, study strategies, and digital business.
-- **Interactive CLI Terminal (Ctrl+`):** Authentic retro-futuristic hacker terminal with working CLI commands.
-- **Command Palette (Ctrl+K):** Lightning-fast keyboard-first omni-navigation.
-- **Synthesized Web Audio Engine:** Non-intrusive sound effects synthesized via Web Audio API.
-- **Bilingual Engine:** Seamless English ⟷ বাংলা (Bangla) translation.
+## ২. বারোটি ডিজাইন (প্রতিটি আলাদা ফাইল)
 
----
+| # | ফাইল | নাম | চেহারা |
+|---|---|---|---|
+| 01 | `designs/01-aurora.html` | **Aurora Glass** | গ্লাস, ভায়োলেট-সায়ান গ্লো, ড্রিমি অরোরা |
+| 02 | `designs/02-noir.html` | **Editorial Noir** | ম্যাগাজিন সেরিফ, গোল্ড ফয়েল, শান্ত প্রিমিয়াম |
+| 03 | `designs/03-brutalist.html` | **Neo Brutalist** | মোটা কালো বর্ডার, অফসেট ব্লক, অ্যাসিড-ইয়েলো |
+| 04 | `designs/04-cyberpunk.html` | **Cyberpunk Neon** | ম্যাজেন্টা-সায়ান নিয়ন, নাইট সিটি গ্রিড |
+| 05 | `designs/05-swiss.html` | **Swiss Grid** | ইন্টারন্যাশনাল টাইপোগ্রাফি, লাল অ্যাকসেন্ট, কঠিন গ্রিড |
+| 06 | `designs/06-vaporwave.html` | **Vaporwave Sunset** | পিচ-ভায়োলেট ডাস্ক, ক্রোম টেক্সট, রেট্রো |
+| 07 | `designs/07-bento.html` | **Bento Dashboard** | প্রোডাক্ট-UI টাইল, ট্যাবুলার নাম্বার, নীল অ্যাকসেন্ট |
+| 08 | `designs/08-luxury.html` | **Golden Hour** | ডিপ ফরেস্ট গ্রিন + শ্যাম্পেন গোল্ড, খোদাই করা সেরিফ |
+| 09 | `designs/09-terminal.html` | **Terminal Hacker** | ফসফর গ্রিন, মনোস্পেস, প্রম্পট `$` |
+| 10 | `designs/10-playful.html` | **Playful Soft** | ক্যান্ডি প্যাস্টেল, স্কুইশি কর্নার, মজার |
+| 11 | `designs/11-glass.html` | **Glass Air** | ফ্রস্টেড প্যানে, কালারফুল মেশ, হালকা-হাওয়া |
+| 12 | `designs/12-emerald.html` | **Emerald Minimal** | সেজ পেপার, ফরেস্ট ইনক, একটাই সবুজ অ্যাকসেন্ট |
 
-## 🚀 Live Preview & Deployment
+প্রতিটি ফাইল খুললে সেই ডিজাইনই সক্রিয় থাকে (নিচের ডকে বদলানোও যায়)।
 
-- **Live URL:** [https://mipolash-prog.github.io/polash-ai-os-v3/](https://mipolash-prog.github.io/polash-ai-os-v3/)
-- **Repository:** [https://github.com/MIPolash-Prog/polash-ai-os-v3](https://github.com/MIPolash-Prog/polash-ai-os-v3)
+## ৩. সব ডিজাইনেই যা আছে
 
----
+- **Polash Assistant** — নিজের ভাষায় প্রশ্ন (বাংলা/ইংরেজি), দাম · সার্ভিস · কাজ দেওয়া · ঢাকার সময় সব উত্তর দেয়
+- **AI Tools Hub** — ১৯ টুল, সার্চ + ৭ ক্যাটাগরি
+- **Contact form** — ভ্যালিডেশনসহ সোজা ইমেইল ড্রাফট + WhatsApp
+- **বাংলা ⇄ English**, **ডার্ক ⇄ লাইট**, **Ctrl/⌘+K** কমান্ড প্যালেট
+- ৮ শহরের লাইভ ঘড়ি, স্ক্রল প্রগ্রেস, মোবাইল মেনু, ফোন/ট্যাব/ডেস্কটপ রেসপন্সিভ
+- ডিজাইনের স্বভাব অনুযায়ী থিম নিজে থেকেই ঠিক হয় (যেমন Brutalist/Swiss/Bento সাদা, Terminal/Cyberpunk কালো)
 
-## 📬 Contact & Hire
+## ৪. পাবলিশ করবেন যেভাবে
 
-- **WhatsApp:** [+880 1723 328 481](https://wa.me/8801723328481)
-- **Email:** [Polash@programmer.net](mailto:Polash@programmer.net)
-- **Upwork:** [Monjurul Islam Polash](https://www.upwork.com/freelancers/~01e2a611d178fd578d)
-- **Fiverr:** [website1_1](https://www.fiverr.com/website1_1)
-- **LinkedIn:** [Monjurul Islam Polash](https://www.linkedin.com/in/monjurul-islam-p-417782147)
+**সব ডিজাইন একসাথে (সুপারিশ):**
+1. `index.html` আর `designs/` ফোল্ডারটা আপনার `polash-ai-os` রিপোতে আপলোড করুন
+2. GitHub Pages লাইভ হবে: `https://mipolash-prog.github.io/polash-ai-os/`
 
----
-© 2026 **Monjurul Islam Polash**. All rights reserved.
+**শুধু একটা ডিজাইন চাইলে:**
+1. `designs/0X-....html` ডাউনলোড করে নাম দিন `index.html`
+2. পুরোনো `index.html`-এর জায়গায় আপলোড করুন → লাইভ
+
+## ৫. নিজের মতো বদলাতে
+
+- **টেক্সট**: `index.html`-এর ভেতরে `I18N` অংশে (ইংরেজি + বাংলা) লেখা বদলান
+- **টুলস**: একই ফাইলে `TOOLS` অ্যারেতে নাম/লিংক/বর্ণনা যোগ করুন
+- **ঘড়ির শহর**: `CITIES` অ্যারেতে
+- **রঙ/ফন্ট**: প্রতিটি ডিজাইনের শুরুতে `:root { }` ভ্যারিয়েবলগুলো বদলালেই পুরো ডিজাইন বদলে যাবে
+- **সোর্স থেকে রিবিল্ড**: `src/` ফোল্ডারে অংশগুলো আছে —
+  ```
+  python3 src/build_site.py
+  ```
+  চালালে `index.html` + `designs/*` সব আবার তৈরি হবে
+
+> নোট: ফন্ট Google Fonts থেকে আসে। ইন-অ্যাপ প্রিভিউতে ইন্টারনেট বন্ধ থাকায় ফন্ট আসে না (সিস্টেম ফন্টে দেখায়); ব্রাউজার/GitHub Pages-এ পুরো রূপ দেখা যাবে।
