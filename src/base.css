@@ -1182,3 +1182,14 @@ html[data-combined="true"] .eyebrow.designtag {
   animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important;
 }
 [data-motion="off"] html, [data-motion="off"] body { scroll-behavior: auto !important; }
+
+/* --- hero tagline links (Build / Learn / Earn / Grow) --- */
+.h1-link {
+  color: inherit; text-decoration: underline;
+  text-decoration-style: dotted; text-decoration-color: var(--border-strong);
+  text-decoration-thickness: .045em; text-underline-offset: .14em;
+  transition: text-decoration-color .3s var(--ease), text-decoration-style .3s var(--ease);
+}
+.h1-link:hover { text-decoration-color: currentColor; text-decoration-style: solid; }
+.h1-link:focus-visible { outline: 2px solid var(--ring); outline-offset: 6px; border-radius: 6px; }
+.h1-link .grad-text { text-decoration: inherit; }
