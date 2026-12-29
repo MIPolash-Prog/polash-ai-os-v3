@@ -628,6 +628,22 @@
           </div>
         </div>
         <div class="card">
+          <h3 class="auto-h">🤖 <span data-i18n="set_ai_t">Live AI backend</span></h3>
+          <div class="set-block">
+            <div class="set-meta"><span data-i18n="set_ai_d">Connect a Cloudflare Worker proxy — real AI answers, free tier</span></div>
+            <input class="input" id="setAiUrl" type="url" inputmode="url" placeholder="https://polash-ai-assistant.your-name.workers.dev" style="width:100%" aria-label="AI backend URL">
+            <small class="st-note" id="setAiStatus">—</small>
+          </div>
+          <div class="set-row">
+            <div><b data-i18n="set_ai_cfg">Configure</b><small data-i18n="set_ai_cfg_d">Save, test or clear the Worker URL — the AI key never touches your browser</small></div>
+            <div class="btn-row">
+              <button class="btn btn-primary btn-sm" id="setAiSave" type="button" data-i18n="set_ai_save">Save</button>
+              <button class="btn btn-ghost btn-sm" id="setAiTest" type="button" data-i18n="set_ai_test">Test</button>
+              <button class="btn btn-ghost btn-sm" id="setAiClear" type="button" data-i18n="set_ai_clear">Clear</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
           <h3 class="auto-h">🔗 <span data-i18n="set_links">Links</span></h3>
           <div class="set-row"><div><b>Live site (v3)</b><small>mipolash-prog.github.io/polash-ai-os-v3</small></div>
             <a class="btn btn-ghost btn-sm" href="https://mipolash-prog.github.io/polash-ai-os-v3/" target="_blank" rel="noopener">Open ↗</a></div>

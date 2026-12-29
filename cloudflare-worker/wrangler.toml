@@ -1,0 +1,7 @@
+name = "polash-ai-assistant"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# Workers AI binding — free tier, no API key needed
+[ai]
+binding = "AI"

@@ -3463,6 +3463,22 @@ html[data-combined="true"] .eyebrow.designtag {
           </div>
         </div>
         <div class="card">
+          <h3 class="auto-h">🤖 <span data-i18n="set_ai_t">Live AI backend</span></h3>
+          <div class="set-block">
+            <div class="set-meta"><span data-i18n="set_ai_d">Connect a Cloudflare Worker proxy — real AI answers, free tier</span></div>
+            <input class="input" id="setAiUrl" type="url" inputmode="url" placeholder="https://polash-ai-assistant.your-name.workers.dev" style="width:100%" aria-label="AI backend URL">
+            <small class="st-note" id="setAiStatus">—</small>
+          </div>
+          <div class="set-row">
+            <div><b data-i18n="set_ai_cfg">Configure</b><small data-i18n="set_ai_cfg_d">Save, test or clear the Worker URL — the AI key never touches your browser</small></div>
+            <div class="btn-row">
+              <button class="btn btn-primary btn-sm" id="setAiSave" type="button" data-i18n="set_ai_save">Save</button>
+              <button class="btn btn-ghost btn-sm" id="setAiTest" type="button" data-i18n="set_ai_test">Test</button>
+              <button class="btn btn-ghost btn-sm" id="setAiClear" type="button" data-i18n="set_ai_clear">Clear</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
           <h3 class="auto-h">🔗 <span data-i18n="set_links">Links</span></h3>
           <div class="set-row"><div><b>Live site (v3)</b><small>mipolash-prog.github.io/polash-ai-os-v3</small></div>
             <a class="btn btn-ghost btn-sm" href="https://mipolash-prog.github.io/polash-ai-os-v3/" target="_blank" rel="noopener">Open ↗</a></div>
@@ -3642,6 +3658,7 @@ html[data-combined="true"] .eyebrow.designtag {
       footer_rights: "All rights reserved.", to_top: "Top",
       palette_ph: "Search sections, tools, actions…", palette_hint: "↑↓ navigate · Enter open · Esc close",
        act_lang: "Switch language (বাংলা / English)", act_theme: "Toggle dark / light theme",
+       set_ai_t: "Live AI backend", set_ai_d: "Connect a Cloudflare Worker proxy — the assistant then answers any question with a real AI (free tier)", set_ai_cfg: "Configure", set_ai_cfg_d: "Save, test or clear the Worker URL — the AI key never touches your browser", set_ai_save: "Save", set_ai_test: "Test", set_ai_clear: "Clear",
       nav_prompts: "Prompts", nav_designs: "Designs",
       nav_vault: "Vault", nav_workspace: "Workspace", nav_youtube: "YouTube", nav_aifree: "Free AI",
       nav_automation: "Automation", nav_studio: "Studio", nav_settings: "Settings",
@@ -3757,6 +3774,7 @@ html[data-combined="true"] .eyebrow.designtag {
       footer_rights: "সর্বস্বত্ব সংরক্ষিত।", to_top: "উপরে",
       palette_ph: "সেকশন, টুলস, অ্যাকশন খুঁজুন…", palette_hint: "↑↓ সরান · Enter খুলুন · Esc বন্ধ",
        act_lang: "ভাষা বদলান (English / বাংলা)", act_theme: "ডার্ক / লাইট থিম বদলান",
+       set_ai_t: "লাইভ AI ব্যাকএন্ড", set_ai_d: "Cloudflare Worker প্রক্সি জুড়ুন — তাহলে অ্যাসিস্ট্যান্ট যেকোনো প্রশ্নের সত্যিকারের AI উত্তর দেবে (ফ্রি টিয়ার)", set_ai_cfg: "কনফিগার", set_ai_cfg_d: "Worker লিংক সেভ, টেস্ট বা মুছুন — AI কী কখনো ব্রাউজারে আসে না", set_ai_save: "সেভ", set_ai_test: "টেস্ট", set_ai_clear: "ক্লিয়ার",
       nav_prompts: "প্রম্পট", nav_designs: "ডিজাইন",
       nav_vault: "ভল্ট", nav_workspace: "ওয়ার্কস্পেস", nav_youtube: "ইউটিউব", nav_aifree: "ফ্রি AI",
       nav_automation: "অটোমেশন", nav_studio: "স্টুডিও", nav_settings: "সেটিংস",
@@ -4355,17 +4373,57 @@ html[data-combined="true"] .eyebrow.designtag {
     var a = ANSWERS[id] || ANSWERS.fallback;
     return a[lang] || a.en;
   }
+  /* ---- Live AI backend (Cloudflare Worker proxy) ---- */
+  function aiUrl() { try { return (localStorage.getItem("paos:aiBackend") || "").trim(); } catch (e) { return ""; } }
+  var chatHist = [];
+  function aiHist(role, text) { chatHist.push({ role: role, content: text }); if (chatHist.length > 8) chatHist = chatHist.slice(-8); }
+  function setAsstStatus() {
+    var el = document.querySelector('[data-i18n="asst_status"]');
+    if (el) el.textContent = aiUrl() ? (lang === "bn" ? "লাইভ AI · Cloudflare" : "Live AI · Cloudflare") : (lang === "bn" ? "অনলাইন · লোকাল মোড" : "Online · local mode");
+  }
+  function askSmart(clean, typing, id) {
+    var ctrl = new AbortController();
+    var to = setTimeout(function () { ctrl.abort(); }, 25000);
+    fetch(aiUrl().replace(/\/+$/, "") + "/chat", {
+      method: "POST", signal: ctrl.signal,
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message: clean, lang: lang, history: chatHist })
+    }).then(function (r) { return r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status)); })
+      .then(function (d) {
+        clearTimeout(to);
+        var reply = String((d && d.reply) || "").trim();
+        if (!reply) throw new Error("empty");
+        typing.remove();
+        addMsg("bot", esc(reply).replace(/\n/g, "<br>"));
+        aiHist("assistant", reply);
+      })
+      .catch(function () {
+        clearTimeout(to);
+        typing.remove();
+        var note = lang === "bn" ? "\n\n<i>(লোকাল মোড — লাইভ AI ব্যাকএন্ড পাওয়া যায়নি)</i>" : "\n\n<i>(Local mode — live AI backend unreachable)</i>";
+        addMsg("bot", esc(answerFor(id)) + note);
+        aiHist("assistant", answerFor(id));
+      });
+  }
   function ask(text, forced) {
     var clean = (text || "").trim();
     if (!clean) return;
     addMsg("user", esc(clean));
+    aiHist("user", clean);
     var id = forced || detectIntent(clean);
     var typing = addMsg("bot typing", "<i></i><i></i><i></i>");
+    if (aiUrl()) { askSmart(clean, typing, id); return; }
     setTimeout(function () {
       typing.remove();
-      addMsg("bot", esc(answerFor(id)));
+      var a = answerFor(id);
+      addMsg("bot", esc(a));
+      aiHist("assistant", a);
     }, 430);
   }
+  document.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest("#setLang, [data-lang], #langBtn")) setTimeout(setAsstStatus, 80);
+  }, true);
+  setAsstStatus();
 
   $("#chatForm").addEventListener("submit", function (e) {
     e.preventDefault();
@@ -4379,6 +4437,7 @@ html[data-combined="true"] .eyebrow.designtag {
   });
   $("#chatReset").addEventListener("click", function () {
     chat.innerHTML = "";
+    chatHist = [];
     chatStarted = false;
     botSay("asst_hello");
     toast(t("chat_cleared"));
@@ -5597,6 +5656,38 @@ html[data-combined="true"] .eyebrow.designtag {
         ].map(function (r) { return '<div class="key-row"><span>' + r[1] + "</span><kbd>" + r[0] + "</kbd></div>"; }).join("") + "</div>");
     });
     var ex = $("#stExport"); if (ex) ex.addEventListener("click", paosExport);
+    /* ---- Live AI backend settings ---- */
+    var aiIn = $("#setAiUrl");
+    if (aiIn) {
+      var aiStat = $("#setAiStatus");
+      var aiMsg = function (s, c) { if (aiStat) { aiStat.textContent = s; aiStat.style.color = c || ""; } };
+      var aiNorm = function (v) { return v.trim().replace(/\/+$/, ""); };
+      try { var aiSaved = (localStorage.getItem("paos:aiBackend") || "").trim(); if (aiSaved) aiIn.value = aiSaved; } catch (e) {}
+      if (aiIn.value) aiMsg(L("Connected", "সংযুক্ত"), "var(--cyan)");
+      $("#setAiSave").addEventListener("click", function () {
+        var v = aiNorm(aiIn.value);
+        if (v && !/^https:\/\//.test(v) && !/^http:\/\/(localhost|127\.0\.0\.1)/.test(v)) { aiMsg(L("URL must start with https://", "লিংকটি https:// দিয়ে শুরু হতে হবে"), "#f87171"); return; }
+        try { if (v) localStorage.setItem("paos:aiBackend", v); else localStorage.removeItem("paos:aiBackend"); } catch (e) {}
+        setAsstStatus();
+        aiMsg(v ? L("Saved — now press Test", "সেভ হয়েছে — এবার টেস্ট চাপুন") : L("Cleared — local answers only", "মুছে ফেলা হয়েছে — এখন লোকাল উত্তর চলবে"), v ? "var(--cyan)" : "");
+      });
+      $("#setAiTest").addEventListener("click", function () {
+        var v = aiNorm(aiIn.value);
+        if (!v) { aiMsg(L("Paste a Worker URL first", "আগে Worker লিংক দিন"), "#f87171"); return; }
+        aiMsg(L("Testing…", "পরীক্ষা চলছে…"), "");
+        var btn = this; btn.disabled = true;
+        var ctrl = new AbortController(); var to = setTimeout(function () { ctrl.abort(); }, 20000);
+        fetch(v + "/chat", { method: "POST", signal: ctrl.signal, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: "ping", lang: "en", history: [] }) })
+          .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+          .then(function (d) { clearTimeout(to); btn.disabled = false; aiMsg(d && d.reply ? L("Connected — live AI is working", "সংযুক্ত — লাইভ AI কাজ করছে") : L("Connected but odd reply", "সংযুক্ত, কিন্তু উত্তর অদ্ভুত"), "var(--cyan)"); })
+          .catch(function () { clearTimeout(to); btn.disabled = false; aiMsg(L("Failed — check the URL and the Worker deploy", "ব্যর্থ — লিংক ও Worker ডিপ্লয় দেখুন"), "#f87171"); });
+      });
+      $("#setAiClear").addEventListener("click", function () {
+        try { localStorage.removeItem("paos:aiBackend"); } catch (e) {}
+        aiIn.value = ""; setAsstStatus();
+        aiMsg(L("Cleared — local answers only", "মুছে ফেলা হয়েছে — এখন লোকাল উত্তর চলবে"), "");
+      });
+    }
     var im = $("#stImport");
     if (im) im.addEventListener("change", function () { if (this.files && this.files[0]) paosImport(this.files[0]); this.value = ""; });
     var er = $("#stErase");
@@ -5634,6 +5725,7 @@ html[data-combined="true"] .eyebrow.designtag {
   if (yr) yr.textContent = new Date().getFullYear();
   applyTheme();
   applyLang();
+  setAsstStatus();
   setTimeout(function () { $$(".reveal").forEach(function (el) { el.classList.add("in"); }); }, 1200);
 })();
 
